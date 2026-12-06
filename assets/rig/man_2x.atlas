@@ -4,28 +4,28 @@ filter: Linear, Linear
 arm_l
 bounds: 624, 1199, 283, 300
 arm_r
-bounds: 2, 1515, 175, 201
+bounds: 2, 1515, 155, 201
 chair
 bounds: 2, 2, 773, 838
 eyes_open
-bounds: 341, 1718, 132, 79
+bounds: 139, 1718, 132, 79
 face_awake
-bounds: 517, 1515, 171, 182
+bounds: 497, 1515, 171, 182
 hands
-bounds: 2, 1718, 200, 121
+bounds: 808, 1515, 200, 121
 head
-bounds: 179, 1515, 185, 194
+bounds: 159, 1515, 185, 194
 head_shadow
-bounds: 690, 1515, 136, 141
+bounds: 670, 1515, 136, 141
 legs
 bounds: 2, 1199, 620, 314
 mouth_grin
-bounds: 475, 1718, 121, 79
+bounds: 273, 1718, 121, 79
 neck
-bounds: 204, 1718, 135, 101
+bounds: 2, 1718, 135, 101
 shoes
 bounds: 2, 842, 305, 355
 tie
-bounds: 366, 1515, 149, 192
+bounds: 346, 1515, 149, 192
 torso
 bounds: 309, 842, 517, 346

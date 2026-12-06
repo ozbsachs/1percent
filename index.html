@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="description" content="The 1 Percent by Hooligans Studios. The richest man in the building is asleep, and he is still winning.">
 <title>The 1 Percent</title>
-<link rel="stylesheet" href="game.css?v=5efd3b13">
+<link rel="stylesheet" href="game.css?v=e3853163">
 </head>
 <body>
 <div id="bg"><div id="room"></div><div id="bgBonus"></div></div>
@@ -13,7 +13,7 @@
 <div id="stage">
   <img id="logo" alt="The 1 Percent" draggable="false">
   <div id="board">
-    <img id="frame" alt="" draggable="false">
+    <img id="frame" alt="" draggable="false"><div id="blamps"></div>
     <div id="plaque"><div id="ticker"><div id="tape"></div><div id="tstop"></div></div></div>
     <div id="well"><div id="reels"></div><div id="fx"></div><div id="cells"></div><svg id="lines" xmlns="http://www.w3.org/2000/svg"></svg><canvas id="symfx"></canvas><div id="lamts"></div><div id="banner" hidden></div></div>
   </div>
@@ -21,7 +21,7 @@
   <div id="hud">
     <button id="bBuy" class="hb" aria-label="Buy bonus"><img id="iArrow" alt="" draggable="false"><span id="buyPlate"><span id="buyW1">BUY</span><span id="buyW2">BONUS</span></span></button>
     <div id="panel">
-      <img id="iDeck" alt="" draggable="false">
+      <img id="iDeck" alt="" draggable="false"><i id="deckFix" hidden></i>
       <button id="bInfo" class="pk" aria-label="Menu, rules and paytable"><img id="kMenu" class="ki" alt="" draggable="false"></button>
       <div class="ro" id="roBal"><span class="lab">BALANCE</span><span class="val" id="vBal"></span></div>
       <button id="bBet" class="pk" aria-label="Lower the bet"><img id="kMinus" class="ki" alt="" draggable="false"></button>
@@ -34,7 +34,6 @@
     <i id="spinIcon"></i>
     <button id="bAuto" class="hb" aria-label="Autoplay"><img id="iAuto" alt="" draggable="false"><i id="autoDot"></i><b id="autoN"></b></button>
     <button id="bTurbo" class="hb" aria-label="Speed"><img id="iTurbo" alt="" draggable="false"><span id="bolts"></span></button>
-    <i id="tilePlug"></i>
   </div>
   <div id="side">
     <div id="bonusBox" hidden>
@@ -110,9 +109,10 @@
 </div></div>
 
 <div id="toast" role="status" aria-live="polite"></div>
+<div id="speedTag" role="status" aria-live="polite" hidden></div>
 <div id="fatal" hidden><div id="fatalCard"><div id="fatalText"></div><button id="fatalBtn" class="chunk go">Reload</button></div></div>
 <div id="rotate" hidden><span id="rotText">Turn your phone sideways for a wider board</span></div>
 <div id="loader"><div id="loaderIn"><div id="loaderName">THE 1 PERCENT</div><div id="loaderBar"><i id="loaderFill"></i></div><div id="loaderMsg">Loading</div></div></div>
-<script src="game.js?v=330dfa65"></script>
+<script src="game.js?v=dce5223b"></script>
 </body>
 </html>

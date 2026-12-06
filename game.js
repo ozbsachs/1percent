@@ -1,6 +1,6 @@
 (function(){'use strict';
 const ART={"egg_cashTower":{"f":"egg_cashTower.webp","w":375,"h":1148,"src":"props/easter/cash-tower-cut.png","base":0.9983,"v":"16b85576"},"egg_cashPile":{"f":"egg_cashPile.webp","w":520,"h":465,"src":"props/easter/cash-pile-cut.png","base":0.8767,"v":"d26e47db"},"egg_cashPallet":{"f":"egg_cashPallet.webp","w":620,"h":653,"src":"props/easter/cash-pallet-cut.png","base":0.9955,"v":"0746d05e"},"egg_cashDuffel":{"f":"egg_cashDuffel.webp","w":520,"h":471,"src":"props/easter/cash-duffel-cut.png","base":0.9939,"v":"2ece26fb"},"egg_cashDuffelB":{"f":"egg_cashDuffelB.webp","w":520,"h":386,"src":"props/easter/cash-duffel-b-cut.png","base":0.9932,"v":"73836c34"},"egg_safe":{"f":"egg_safe.webp","w":482,"h":588,"src":"props/easter/safe-cut.png","base":0.9966,"v":"846b7c81"},"egg_champagne":{"f":"egg_champagne.webp","w":272,"h":861,"src":"props/easter/champagne-cut.png","base":0.9977,"v":"f5897625"},"egg_goldStack":{"f":"egg_goldStack.webp","w":520,"h":418,"src":"props/easter/gold-stack-cut.png","base":0.9987,"v":"aa318d09"},"bg":{"f":"bg.webp","w":2200,"h":1228,"src":"bg/office-C1.png","v":"aa39826f","a":"bg.avif","av":"21126e14"},"frame":{"f":"frame.webp","w":1500,"h":1223,"src":"frame/frame-C1-cut.png","topStep":3,"top":[0,135,131,127,123,68,63,60,57,55,52,50,48,45,43,40,38,35,33,30,28,25,23,21,19,17,14,12,9,7,5,3,2,1,3,5,8,10,12,15,17,19,22,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,24,24,25,27,30,33,36,39,41,44,46,48,50,53,56,64,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,70,72,72,72,72,71,70,70,69,69,68,68,68,67,67,67,67,66,66,65,65,65,64,64,63,63,63,63,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,58,52,49,47,45,43,40,37,34,31,29,29,29,29,29,29,29,29,29,29,29,29,29,29,30,33,38,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,41,40,35,31,29,28,28,28,28,28,28,28,28,28,28,28,28,29,29,31,34,37,40,43,45,48,50,52,62,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,64,68,69,69,69,69,69,68,67,66,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,55,52,49,47,44,42,40,37,35,33,31,28,26,24,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,22,21,19,17,14,12,10,8,6,3,2,1,3,5,8,11,14,16,19,21,23,25,28,30,33,35,38,40,42,45,47,49,51,54,56,58,61,65,123,126,130,133,138],"v":"eb2b6990"},"hudArrow":{"f":"hudArrow.webp","w":328,"h":327,"src":"hud/hud-C1-cut.png","x":0,"y":0,"cw":326,"of":[1600,327],"v":"4a4872f3"},"hudPanelL":{"f":"hudPanelL.webp","w":116,"h":327,"src":"hud/hud-C1-cut.png","x":326,"y":0,"cw":114,"of":[1600,327],"v":"4cace55f"},"hudPanelM":{"f":"hudPanelM.webp","w":622,"h":327,"src":"hud/hud-C1-cut.png","x":440,"y":0,"cw":620,"of":[1600,327],"v":"53f64ce8"},"hudPanelR":{"f":"hudPanelR.webp","w":114,"h":327,"src":"hud/hud-C1-cut.png","x":1060,"y":0,"cw":112,"of":[1600,327],"v":"4470457a"},"hudSpin":{"f":"hudSpin.webp","w":323,"h":327,"src":"hud/hud-C1-cut.png","x":1172,"y":0,"cw":428,"of":[1600,327],"v":"0dc3cc94"},"ledge":{"f":"ledge.webp","w":328,"h":327,"src":"hud/hud-C1-cut.png","of":[1600,327],"top":[0.0238,0.1424],"v":"11d449c0"},"hudAuto":{"f":"hudAuto.webp","w":117,"h":115,"src":"hud/hud-C1-cut.png","x":1483,"y":57,"cw":117,"of":[1600,327],"v":"a838c818"},"hudTurbo":{"f":"hudTurbo.webp","w":125,"h":115,"src":"hud/hud-C1-cut.png","x":1463,"y":169,"cw":125,"of":[1600,327],"v":"0599c1e9"},"logo":{"f":"logo.webp","w":800,"h":407,"src":"logo/logo-C-raster-cut.png","v":"9955b864"},"man":{"f":"man.webp","w":1500,"h":1212,"src":"hero/man-A-cut.png","v":"bafe9229"},"sym0":{"f":"sym0.webp","w":360,"h":337,"src":"symbols/yacht-cut.png","name":"YACHT","v":"e93fc442"},"sym1":{"f":"sym1.webp","w":360,"h":466,"src":"symbols/briefcase-cut.png","name":"BRIEFCASE","v":"6d841500"},"sym2":{"f":"sym2.webp","w":360,"h":591,"src":"symbols/gold-watch-cut.png","name":"GOLD WATCH","v":"5836e385"},"sym3":{"f":"sym3.webp","w":360,"h":353,"src":"symbols/cigar-box-cut.png","name":"CIGAR BOX","v":"8b84bc86"},"sym4":{"f":"sym4.webp","w":360,"h":396,"src":"symbols/gold-pen-cut.png","name":"GOLD PEN","v":"6d040085"},"sym5":{"f":"sym5.webp","w":360,"h":287,"src":"symbols/cufflinks-cut.png","name":"CUFFLINKS","v":"50030dd1"},"sym6":{"f":"sym6.webp","w":360,"h":299,"src":"symbols/business-card-cut.png","name":"BUSINESS CARD","v":"1872fcba"},"sym7":{"f":"sym7.webp","w":360,"h":393,"src":"symbols/espresso-cup-cut.png","name":"ESPRESSO","v":"4581da35"},"sym8":{"f":"sym8.webp","w":360,"h":443,"src":"symbols/whisky-neat-cut.png","name":"WHISKY","v":"2b92717b"},"sym9":{"f":"sym9.webp","w":360,"h":604,"src":"symbols/ph-button-cut.png","name":"PENTHOUSE BUTTON","v":"c46b3b5f"},"sym10":{"f":"sym10.webp","w":360,"h":348,"src":"symbols/contract-cut.png","name":"CONTRACT","v":"43a9ff0d"},"wild_glass_back":{"f":"wild_glass_back.webp","w":360,"h":440,"src":"layers/whisky-painted/glass_back.png","layer":"wild","v":"470b7422"},"wild_whisky_body":{"f":"wild_whisky_body.webp","w":360,"h":440,"src":"layers/whisky-painted/whisky_body.png","layer":"wild","v":"debf8878"},"wild_whisky_surface":{"f":"wild_whisky_surface.webp","w":360,"h":440,"src":"layers/whisky-painted/whisky_surface.png","layer":"wild","v":"7009719b"},"wild_ice_1":{"f":"wild_ice_1.webp","w":360,"h":440,"src":"layers/whisky-painted/ice_1.png","layer":"wild","v":"562b66a0"},"wild_ice_2":{"f":"wild_ice_2.webp","w":360,"h":440,"src":"layers/whisky-painted/ice_2.png","layer":"wild","v":"4a0c9ebf"},"wild_ice_3":{"f":"wild_ice_3.webp","w":360,"h":440,"src":"layers/whisky-painted/ice_3.png","layer":"wild","v":"a09c9d0a"},"wild_whisky_front":{"f":"wild_whisky_front.webp","w":360,"h":440,"src":"layers/whisky-painted/whisky_front.png","layer":"wild","v":"297ff802"},"wild_glass_front":{"f":"wild_glass_front.webp","w":360,"h":440,"src":"layers/whisky-painted/glass_front.png","layer":"wild","v":"bf083f50"},"form_empty":{"f":"form_empty.webp","w":384,"h":342,"src":"forms/form-empty.png","num":[0.1709,0.1908,0.6592,0.5713],"obj":[0.001,0.0735,0.999,0.864],"pan":[0.126,0.1283,0.749,0.6963],"ink":"gold","v":"c558edb0"},"form_paper":{"f":"form_paper.webp","w":384,"h":342,"src":"forms/form-paper.png","num":[0.1924,0.2785,0.6143,0.3958],"obj":[0,0.0746,0.9941,0.8651],"pan":[0.1504,0.2346,0.6982,0.4836],"ink":"ink","v":"f09a7c23"},"form_bronze":{"f":"form_bronze.webp","w":384,"h":342,"src":"forms/form-bronze.png","num":[0.2354,0.2588,0.5313,0.4353],"obj":[0.002,0.0735,0.9961,0.8586],"pan":[0.1992,0.2105,0.6035,0.5318],"ink":"gold","v":"7c82985f"},"form_gold":{"f":"form_gold.webp","w":384,"h":342,"src":"forms/form-gold.png","num":[0.2539,0.3224,0.4922,0.3344],"obj":[0.001,0.1129,0.9971,0.8246],"pan":[0.2207,0.2851,0.5586,0.409],"ink":"gold","v":"9fea68b0"},"form_diamond":{"f":"form_diamond.webp","w":384,"h":342,"src":"forms/form-diamond.png","num":[0.2246,0.3059,0.5498,0.3586],"obj":[0.0068,0.1184,0.9863,0.773],"pan":[0.1875,0.2664,0.624,0.4375],"ink":"gold","v":"2410013f"},"letters_gold":{"f":"letters_gold.webp","w":1099,"h":948,"src":"lettering/glyphs","letters":{"cap":1,"cw":1.404,"ch":1.4091,"base":1.1717,"pad":0.0303,"cols":7,"rows":6,"space":0.298,"g":{"0":[0,0.8333,0.8232,-0.0051],"1":[1,0.5455,0.8232,0.1364],"2":[2,0.7576,0.8232,0.0303],"3":[3,0.7828,0.8232,0.0202],"4":[4,0.8636,0.8232,-0.0202],"5":[5,0.7828,0.8232,0.0202],"6":[6,0.7929,0.8232,0.0152],"7":[7,0.7626,0.8232,0.0303],"8":[8,0.803,0.8232,0.0101],"9":[9,0.7929,0.8232,0.0152],"A":[10,1.0303,1.101,0.0354],"B":[11,0.8939,0.9646,0.0354],"C":[12,0.8889,0.9596,0.0354],"D":[13,0.9646,1.0354,0.0354],"E":[14,0.8586,0.9293,0.0354],"F":[15,0.8232,0.8939,0.0354],"G":[16,0.9949,1.0657,0.0354],"H":[17,1.0152,1.0859,0.0354],"I":[18,0.4747,0.5455,0.0354],"J":[19,0.697,0.7677,0.0354],"K":[20,0.9848,1.0556,0.0354],"L":[21,0.8232,0.8939,0.0354],"M":[22,1.1717,1.2424,0.0354],"N":[23,0.9798,1.0505,0.0354],"O":[24,0.9747,1.0455,0.0354],"P":[25,0.8535,0.9242,0.0354],"Q":[26,1.0101,1.0808,0.0354],"R":[27,0.9697,1.0404,0.0354],"S":[28,0.7626,0.8333,0.0354],"T":[29,0.8939,0.9646,0.0354],"U":[30,0.9798,1.0505,0.0354],"V":[31,1.0202,1.0909,0.0354],"W":[32,1.3434,1.4141,0.0354],"X":[33,0.9899,1.0606,0.0354],"Y":[34,0.9798,1.0505,0.0354],"Z":[35,0.8232,0.8939,0.0354],"x":[36,0.6313,0.702,0.0354],"$":[37,0.7626,0.8333,0.0354],",":[38,0.2929,0.3636,0.0354],".":[39,0.2929,0.3636,0.0354],"%":[40,1.0404,1.1111,0.0354]},"kern":{"$1":-0.1869,"$2":-0.0606,"$3":-0.0354,"$4":0.0253,"$5":-0.0455,"$6":-0.0152,"$7":-0.0909,"$9":-0.0758,",0":-0.0505,",1":-0.1212,",2":-0.0253,",3":-0.0152,",5":-0.0202,",6":-0.0657,",7":-0.1212,",8":-0.0152,",9":-0.0606,".0":-0.0455,".1":-0.1212,".2":-0.0253,".3":-0.0152,".5":-0.0202,".6":-0.0606,".7":-0.1212,".8":-0.0152,".9":-0.0606,"x1":-0.1768,"x2":-0.0758,"x3":-0.0404,"x4":0.0202,"x5":-0.0505,"x6":-0.0303,"x7":-0.0303,"x9":-0.0152,"%1":-0.1869,"%2":-0.0455,"%3":-0.0303,"%4":0.0253,"%5":-0.0354,"%6":-0.0253,"%7":-0.202,"%9":-0.0758,"K0":-0.1111,"K1":-0.1616,"K2":-0.0253,"K3":-0.0152,"K4":-0.1313,"K5":-0.0202,"K6":-0.1212,"K7":-0.1263,"K8":-0.0556,"K9":-0.0606,"M0":-0.0909,"M1":-0.1465,"M2":-0.0303,"M3":-0.0202,"M4":-0.0758,"M5":-0.0253,"M6":-0.1111,"M7":-0.0758,"M8":-0.0556,"M9":-0.0657,"0,":-0.0404,"0.":-0.0455,"0K":-0.0859,"0M":-0.096,"1$":-0.1364,"1,":-0.1212,"1.":-0.1212,"1x":-0.2222,"1%":-0.2222,"1K":-0.1364,"1M":-0.1364,"2$":-0.0404,"2,":-0.0556,"2.":-0.0556,"2x":-0.0404,"2%":-0.0556,"2K":-0.0707,"2M":-0.0707,"3$":-0.0202,"3,":-0.0253,"3.":-0.0253,"3x":-0.0202,"3%":-0.0556,"3K":-0.0657,"3M":-0.0657,"4,":-0.0303,"4.":-0.0303,"4%":-0.0354,"4K":-0.0556,"4M":-0.0556,"5$":-0.0253,"5,":-0.0303,"5.":-0.0303,"5x":-0.0202,"5%":-0.0808,"5K":-0.0505,"5M":-0.0707,"6$":-0.0202,"6,":-0.0253,"6.":-0.0303,"6x":-0.0152,"6%":-0.0657,"6K":-0.0556,"6M":-0.0758,"7$":-0.0505,"7,":-0.1212,"7.":-0.1212,"7x":-0.0808,"7%":-0.0303,"7K":-0.0253,"7M":-0.0455,"8%":-0.0505,"8K":-0.0556,"8M":-0.0606,"9$":-0.0253,"9,":-0.0657,"9.":-0.0707,"9x":-0.0253,"9%":-0.0202,"9K":-0.1061,"9M":-0.1162,"$,":-0.0455,"$.":-0.0455,"$x":-0.0354,"$%":-0.0909,"$K":-0.0859,"$M":-0.096,",$":-0.0303,",.":-0.0303,",x":-0.0657,",%":-0.1212,",K":-0.0303,",M":-0.0303,".$":-0.0303,".,":-0.0303,".x":-0.0657,".%":-0.1212,".K":-0.0303,".M":-0.0303,"x$":-0.0455,"x,":-0.0606,"x.":-0.0606,"x%":-0.0354,"xK":-0.1313,"xM":-0.1364,"%$":-0.0354,"%,":-0.0354,"%.":-0.0354,"%x":-0.0354,"%K":-0.0606,"%M":-0.0657,"K$":-0.0303,"K,":-0.0303,"K.":-0.0303,"Kx":-0.197,"K%":-0.1212,"KM":0.0152,"M$":-0.0354,"M,":-0.0354,"M.":-0.0354,"Mx":-0.1364,"M%":-0.0707,"AA":0.0152,"AB":0.0152,"AC":-0.1212,"AG":-0.1212,"AH":0.0152,"AI":0.0152,"AJ":0.0152,"AK":0.0152,"AL":0.0152,"AM":0.0152,"AN":0.0152,"AO":-0.1212,"AP":0.0152,"AQ":-0.1263,"AS":0.0152,"AT":-0.1919,"AU":-0.1515,"AV":-0.2222,"AW":-0.2222,"AX":0.0152,"AY":-0.2222,"AZ":0.0152,"BA":-0.0404,"BB":-0.0404,"BD":-0.0404,"BE":-0.0404,"BF":-0.0404,"BH":-0.0354,"BI":-0.0404,"BK":-0.0354,"BL":-0.0354,"BM":-0.0404,"BN":-0.0404,"BP":-0.0354,"BR":-0.0404,"BT":-0.0354,"BU":-0.0758,"BV":-0.0707,"BW":-0.0707,"BX":-0.0354,"BY":-0.0707,"BZ":-0.0303,"CT":-0.0253,"CU":-0.0202,"CV":-0.0202,"CW":-0.0202,"CY":-0.0202,"DA":-0.1414,"DB":-0.0859,"DD":-0.0859,"DE":-0.0808,"DF":-0.0859,"DH":-0.0859,"DI":-0.0859,"DJ":-0.0556,"DK":-0.0859,"DL":-0.0808,"DM":-0.096,"DN":-0.101,"DP":-0.0859,"DR":-0.0859,"DU":-0.0859,"DV":-0.1313,"DW":-0.1263,"DX":-0.1364,"DY":-0.1263,"DZ":-0.0253,"EA":-0.0152,"EB":-0.0152,"ED":-0.0152,"EE":-0.0152,"EF":-0.0152,"EI":-0.0152,"EM":-0.0152,"EN":-0.0152,"ER":-0.0152,"ET":-0.0404,"EU":-0.0556,"EV":-0.0556,"EW":-0.0556,"EY":-0.0556,"FA":-0.2222,"FB":-0.0152,"FE":-0.0152,"FJ":-0.1869,"FM":-0.0303,"FN":-0.0202,"FR":-0.0152,"FX":-0.0354,"GA":-0.0758,"GB":-0.0758,"GC":0.0152,"GD":-0.0808,"GE":-0.0758,"GF":-0.0808,"GG":0.0152,"GH":-0.0707,"GI":-0.0758,"GJ":-0.0657,"GK":-0.0758,"GL":-0.0707,"GM":-0.0758,"GN":-0.0758,"GO":0.0152,"GP":-0.0707,"GQ":0.0152,"GR":-0.0758,"GT":-0.1212,"GU":-0.0808,"GV":-0.1162,"GW":-0.1162,"GX":-0.0707,"GY":-0.1162,"GZ":-0.0758,"HA":0.0152,"HB":0.0152,"HC":-0.0808,"HD":0.0152,"HE":0.0152,"HF":0.0152,"HG":-0.0808,"HH":0.0152,"HI":0.0152,"HJ":0.0152,"HK":0.0152,"HL":0.0152,"HM":0.0152,"HN":0.0152,"HO":-0.0808,"HP":0.0152,"HQ":-0.0808,"HR":0.0152,"HS":0.0152,"HU":0.0152,"HV":0.0152,"HW":0.0152,"HX":0.0152,"HY":0.0152,"HZ":0.0152,"IC":-0.0808,"IG":-0.0808,"IO":-0.0808,"IQ":-0.0808,"JA":-0.1414,"JB":0.0152,"JC":-0.0808,"JD":0.0152,"JE":0.0152,"JF":0.0152,"JG":-0.0808,"JH":0.0152,"JI":0.0152,"JJ":-0.1162,"JK":0.0152,"JL":0.0152,"JO":-0.0808,"JP":0.0152,"JQ":-0.0808,"JR":0.0152,"JS":-0.0455,"JU":0.0152,"JV":0.0152,"JW":0.0152,"JY":0.0152,"JZ":-0.0303,"KA":0.0152,"KB":0.0152,"KC":-0.1263,"KG":-0.1263,"KH":0.0152,"KI":0.0152,"KJ":0.0152,"KK":0.0152,"KL":0.0152,"KN":0.0152,"KO":-0.1212,"KP":0.0152,"KQ":-0.1263,"KS":0.0152,"KT":-0.0657,"KU":-0.0455,"KV":-0.0455,"KW":-0.0455,"KX":0.0152,"KY":-0.0455,"KZ":0.0152,"LA":-0.0202,"LB":-0.0202,"LD":-0.0202,"LE":-0.0202,"LF":-0.0202,"LH":-0.0152,"LI":-0.0152,"LJ":-0.0152,"LK":-0.0152,"LL":-0.0152,"LM":-0.0152,"LN":-0.0152,"LP":-0.0152,"LR":-0.0202,"LT":-0.2222,"LU":-0.0808,"LV":-0.2222,"LW":-0.2222,"LX":-0.0152,"LY":-0.2222,"LZ":-0.0152,"MC":-0.0859,"MG":-0.0859,"MO":-0.0859,"MQ":-0.0859,"MT":-0.0202,"NA":-0.096,"NB":0.0152,"NC":-0.0909,"ND":0.0152,"NE":0.0152,"NF":0.0152,"NG":-0.0909,"NH":0.0152,"NI":0.0152,"NJ":-0.0909,"NK":0.0152,"NL":0.0152,"NO":-0.0909,"NP":0.0152,"NQ":-0.0909,"NR":0.0152,"NS":-0.0455,"NU":0.0152,"NV":0.0152,"NW":0.0152,"NY":0.0152,"NZ":-0.0303,"OA":-0.1313,"OB":-0.0859,"OD":-0.0859,"OE":-0.0808,"OF":-0.0859,"OH":-0.0859,"OI":-0.0859,"OJ":-0.0556,"OK":-0.0859,"OL":-0.0808,"OM":-0.096,"ON":-0.101,"OP":-0.0859,"OR":-0.0859,"OU":-0.0859,"OV":-0.1313,"OW":-0.1263,"OX":-0.1263,"OY":-0.1263,"OZ":-0.0253,"PA":-0.2222,"PB":-0.0404,"PD":-0.0404,"PE":-0.0354,"PF":-0.0404,"PH":-0.0404,"PI":-0.0404,"PJ":-0.2222,"PK":-0.0354,"PL":-0.0354,"PM":-0.0556,"PN":-0.0505,"PP":-0.0354,"PR":-0.0404,"PU":-0.0404,"PV":-0.0404,"PW":-0.0354,"PX":-0.0606,"PY":-0.0354,"QC":-0.0253,"QG":-0.0253,"QO":-0.0253,"QQ":-0.0253,"QT":-0.0354,"QU":-0.1212,"QV":-0.1616,"QW":-0.1566,"QY":-0.1566,"RA":0.0152,"RB":0.0152,"RC":-0.1212,"RG":-0.1212,"RH":0.0152,"RI":0.0152,"RJ":0.0152,"RK":0.0152,"RL":0.0152,"RM":0.0152,"RN":0.0152,"RO":-0.1162,"RP":0.0152,"RQ":-0.1212,"RS":0.0152,"RT":-0.1111,"RU":-0.1515,"RV":-0.1515,"RW":-0.1515,"RX":0.0152,"RY":-0.1515,"RZ":0.0152,"SA":-0.0505,"SB":-0.0354,"SD":-0.0354,"SE":-0.0354,"SF":-0.0354,"SH":-0.0354,"SI":-0.0354,"SJ":-0.0202,"SK":-0.0354,"SL":-0.0354,"SM":-0.0505,"SN":-0.0455,"SP":-0.0354,"SR":-0.0354,"ST":-0.0505,"SU":-0.0354,"SV":-0.0354,"SW":-0.0354,"SX":-0.0455,"SY":-0.0354,"SZ":-0.0404,"TA":-0.1919,"TJ":-0.1919,"TM":-0.0303,"TN":-0.0202,"TX":-0.0354,"TZ":-0.0152,"UA":-0.1616,"UB":0.0152,"UC":-0.0909,"UD":0.0152,"UE":0.0152,"UF":0.0152,"UG":-0.0909,"UH":0.0152,"UI":0.0152,"UJ":-0.1313,"UK":0.0152,"UL":0.0152,"UO":-0.0909,"UP":0.0152,"UQ":-0.0909,"UR":0.0152,"US":-0.0455,"UU":0.0152,"UV":0.0152,"UW":0.0152,"UY":0.0152,"UZ":-0.0303,"VA":-0.2222,"VB":0.0152,"VC":-0.1313,"VD":0.0152,"VE":0.0152,"VF":0.0152,"VG":-0.1313,"VH":0.0152,"VI":0.0152,"VJ":-0.2121,"VK":0.0152,"VL":0.0152,"VO":-0.1212,"VP":0.0152,"VQ":-0.1263,"VR":0.0152,"VS":-0.0505,"VU":0.0152,"VV":0.0152,"VW":0.0152,"VY":0.0152,"VZ":-0.0303,"WA":-0.2222,"WC":-0.1313,"WG":-0.1313,"WJ":-0.2172,"WO":-0.1212,"WQ":-0.1263,"WS":-0.0505,"WX":-0.0152,"WZ":-0.0354,"XA":0.0152,"XB":0.0152,"XC":-0.1212,"XG":-0.1212,"XH":0.0152,"XI":0.0152,"XJ":0.0152,"XK":0.0152,"XL":0.0152,"XM":0.0152,"XN":0.0152,"XO":-0.1162,"XP":0.0152,"XQ":-0.1212,"XS":0.0152,"XT":-0.0303,"XX":0.0152,"XZ":0.0152,"YA":-0.2222,"YB":0.0152,"YC":-0.1263,"YD":0.0152,"YE":0.0152,"YF":0.0152,"YG":-0.1263,"YH":0.0152,"YI":0.0152,"YJ":-0.2121,"YK":0.0152,"YL":0.0152,"YO":-0.1162,"YP":0.0152,"YQ":-0.1212,"YR":0.0152,"YS":-0.0455,"YU":0.0152,"YV":0.0152,"YW":0.0152,"YY":0.0152,"YZ":-0.0303,"ZA":-0.0152,"ZM":-0.0152,"ZN":-0.0152,"ZT":-0.0253,"ZX":-0.0152,"ZZ":-0.0152}},"v":"a6825b0b"},"letters_ink":{"f":"letters_ink.webp","w":630,"h":540,"src":"lettering/glyphs-ink","v":"f82654eb"},"bgBonus1":{"f":"bgBonus1.webp","w":2200,"h":1228,"src":"bg/bonus/on-the-rocks.png","opaque":true,"v":"eee7145b","a":"bgBonus1.avif","av":"ea5a1d56"},"bgBonus2":{"f":"bgBonus2.webp","w":2200,"h":1228,"src":"bg/bonus/hostile-takeover.png","opaque":true,"v":"7d6455e3","a":"bgBonus2.avif","av":"ab7329ef"},"bgBonus3":{"f":"bgBonus3.webp","w":2200,"h":1228,"src":"bg/bonus/compound-interest.png","opaque":true,"v":"4345d12e","a":"bgBonus3.avif","av":"18e5ea7f"},"part_yacht_yacht":{"f":"part_yacht_yacht.webp","w":360,"h":338,"src":"layers/yacht/yacht.png","part":"yacht","box":[0,0,1,1],"piv":[0.5,0.7994],"v":"5f74f997"},"part_yacht_wake":{"f":"part_yacht_wake.webp","w":315,"h":141,"src":"layers/yacht/wake.png","part":"yacht","box":[0.0319,0.7427,0.8754,0.4175],"piv":[0.5347,0.6163],"v":"262ec27a"},"part_yacht_flag":{"f":"part_yacht_flag.webp","w":109,"h":82,"src":"layers/yacht/flag.png","part":"yacht","box":[0.6535,-0.1375,0.3024,0.2411],"piv":[0.0653,1],"v":"ff458618"},"parts_yacht":{"f":"part_yacht_yacht.webp","w":360,"h":338,"src":"layers/yacht","sym":0,"order":["yacht","wake","flag"],"squash":1,"v":"5f74f997"},"part_watch_watch":{"f":"part_watch_watch.webp","w":360,"h":585,"src":"layers/watch/watch.png","part":"watch","box":[0,0,1,1],"piv":[0.414,0.4512],"v":"01d9d48d"},"part_watch_hand_hour":{"f":"part_watch_hand_hour.webp","w":31,"h":84,"src":"layers/watch/hand_hour.png","part":"watch","box":[0.3737,0.3355,0.086,0.1438],"piv":[0.4688,0.8046],"v":"7eeb011d"},"part_watch_hand_minute":{"f":"part_watch_hand_minute.webp","w":26,"h":139,"src":"layers/watch/hand_minute.png","part":"watch","box":[0.379,0.2777,0.0726,0.238],"piv":[0.4815,0.7292],"v":"1028fcd9"},"parts_watch":{"f":"part_watch_watch.webp","w":360,"h":585,"src":"layers/watch","sym":2,"order":["watch","hand_hour","hand_minute"],"squash":0.918,"v":"01d9d48d"},"hudBuy":{"f":"hudBuy.webp","w":326,"h":327,"src":"ui/buy-tile.png","x":0,"y":0,"cw":326,"of":[1600,327],"words":[0.5568,0.5105],"box":[0.2396,0.2649,0.6342,0.4912],"v":"c19efd76"},"deckDesk":{"f":"deckDesk.webp","w":1268,"h":248,"src":"ui/deck-desktop.png","bal":[0.0284,0.129,0.3912,0.4153],"bet":[0.4235,0.129,0.2319,0.4153],"win":[0.6593,0.129,0.3123,0.4153],"menu":[0.03,0.5645,0.2303,0.2742],"minus":[0.2666,0.5645,0.2303,0.2742],"plus":[0.5032,0.5645,0.2303,0.2742],"sound":[0.7397,0.5645,0.2303,0.2742],"v":"e6128512"},"deckPhone":{"f":"deckPhone.webp","w":900,"h":200,"src":"ui/deck-phone.png","menu":[0.0311,0.12,0.1389,0.36],"bal":[0.1756,0.11,0.6489,0.38],"sound":[0.83,0.12,0.1389,0.36],"bet":[0.0311,0.51,0.4111,0.38],"win":[0.4478,0.51,0.5211,0.38],"v":"05fb73a8"},"iconMenu":{"f":"iconMenu.webp","w":96,"h":96,"src":"ui/icon-menu.png","v":"90fd4705"},"iconMinus":{"f":"iconMinus.webp","w":96,"h":96,"src":"ui/icon-minus.png","v":"b5756cfe"},"iconPlus":{"f":"iconPlus.webp","w":96,"h":96,"src":"ui/icon-plus.png","v":"308cd1ef"},"iconSound":{"f":"iconSound.webp","w":96,"h":96,"src":"ui/icon-sound.png","v":"8e8b995f"},"iconMuted":{"f":"iconMuted.webp","w":96,"h":96,"src":"ui/icon-sound-muted.png","v":"4035daf8"},"chairGround":{"f":"chairGround.webp","w":1140,"h":433,"src":"props/chair-ground.png","box":[-0.001,0.7643,1.0757,0.5062],"v":"fa4ffa16"}};
-const RIG={"man":{"of":[2010,1627],"crop":[8,8,2003,1620],"sets":{"x1":{"f":"man_1x","w":534,"h":432,"ox":267,"heels":[[-236.636,171.81],[-181.389,163.314]],"kb":550},"x2":{"f":"man_2x","w":1067,"h":864,"ox":533.5,"heels":[[-472.773,343.62],[-362.279,326.628]],"kb":729}},"anims":["idle_sleep","idle_twitch","win_small","win_big","win_huge","bonus_trigger","buy_react","brick_react","idle_finger_tap","idle_head_tilt","max_win_wake","max_win_hold","max_win_sleep"]}};
+const RIG={"man":{"of":[2010,1627],"crop":[8,8,2003,1620],"sets":{"x1":{"f":"man_1x","w":534,"h":432,"ox":267,"heels":[[-236.636,171.81],[-181.389,163.314]],"kb":675},"x2":{"f":"man_2x","w":1067,"h":864,"ox":533.5,"heels":[[-472.773,343.62],[-362.279,326.628]],"kb":857}},"anims":["idle_sleep","idle_twitch","win_tiny","win_small","win_big","win_huge","bonus_trigger","bonus_end","buy_react","brick_react","idle_finger_tap","idle_head_tilt","max_win_wake","max_win_hold","max_win_sleep"]}};
 const GAME={"name":"The 1 Percent","studio":"Hooligans Studios","hash":"952ca9cf1a866748","ver":"4c","R":5,"H":4,"cap":33333,"cfg":{"pay":[[0.5,2.5,15],[0.4,2,10],[0.3,1.5,7],[0.3,0.8,5],[0.1,0.4,1.5],[0.1,0.3,1.2],[0.05,0.25,0.8],[0.05,0.2,0.6]],"wild5":15,"weights":[9,10,11,12,13,14,15,16],"ladder":[1,2,3,4,5,10,15,20,25,50,75,100,250],"tiers":{"S":{"v":[1,2,3],"w":[40,35,25]},"M":{"v":[4,5,10,15,20],"w":[28,27,25,12,8]},"L":{"v":[25,50,75,100,250],"w":[45,28,14,9,4]}},"prices":{"TIP":3,"BULL":50,"ROCKS":100,"BLIND":150,"TAKEOVER":250,"COMPOUND":500,"BAILOUT":1000},"lines":[[1,1,1,1,1],[2,2,2,2,2],[0,0,0,0,0],[3,3,3,3,3],[0,1,2,1,0],[3,2,1,2,3],[1,0,0,0,1],[2,3,3,3,2],[1,2,3,2,1],[2,1,0,1,2],[0,1,1,1,0],[3,2,2,2,3],[1,1,0,1,1],[2,2,3,2,2],[0,0,1,0,0],[3,3,2,3,3],[1,1,2,1,1],[2,2,1,2,2],[0,1,0,1,0],[3,2,3,2,3],[1,0,1,0,1],[2,3,2,3,2],[1,2,1,2,1],[2,1,2,1,2],[1,2,2,2,1]],"modes":["BASE","TIP","BULL","ROCKS","BLIND","TAKEOVER","COMPOUND","BAILOUT"]},"cal":{"cap":3333300,"base":{"st":-2,"wildW":1.50398,"scat":[0.008242764312072102,0.0009090909090909091,0.0007491348778468884],"scatLow":[70,23,7],"eventP":5e-8,"tick":{"p":0.125,"st":-2,"boost":0.25,"symW":[10,11,12,12,13,14,14,14],"multW":[1.77321,2.77321,25.46408,5.99999,48.90712,2.90717,6.33904,1.63608,2.51723,0.76716,0.55644,0.35929],"keep":true,"pin":0.75}},"tip":{"scat":[0.01621749652734468,0.005166271515184335,0.004257257598496624]},"bull":{"st":0.35,"wildW":2,"tick":{"st":0.35,"boost":8,"symW":[12,12,12,12,13,13,13,13],"multW":[32.41584,23.32108,14.88685,12.22631,8.67892,3.45262,2.33946,1.22631,0.81499,0.3575,0.17921,0.10092]}},"rocks":{"nat":{"spins":10,"st":0.2,"tossP":0.1,"tossK":[80,20],"tierW":[78,16,6],"ice":3,"maxG":12,"pRet":0.015,"retSpins":5,"maxRet":3,"open":{"p":1,"n":1,"tierW":[78,16,6]}},"buy":{"spins":10,"st":-0.31144,"tossP":0.15,"tossK":[80,20],"tierW":[55,35,10],"ice":3,"maxG":12,"pRet":0.005,"retSpins":5,"maxRet":3,"open":null,"alt":{"p":0.28035,"set":{"open":{"p":1,"n":2,"tierW":[30,60,10]},"tossP":0.75,"tierW":[62,32,6],"pRet":0.02,"floor":100}}},"blind":{"spins":10,"st":-0.31144,"tossP":0.15,"tossK":[80,20],"tierW":[55,35,10],"ice":3,"maxG":12,"pRet":0.005,"retSpins":5,"maxRet":3,"open":null,"alt":{"p":0.28035,"set":{"open":{"p":1,"n":2,"tierW":[30,60,10]},"tossP":0.75,"tierW":[62,32,6],"pRet":0.02,"floor":150}}}},"takeover":{"spins":8,"st":0.45,"wildW":1,"contractW":[69,27,4],"maxStrike":7,"pRet":0.03,"retSpins":5,"maxRet":3,"openP":0,"openN":1,"gold":{"v":[2,3,4,5,10,25,50,100],"w":[47.86102,24,13.03475,7.54054,4.28185,1.91853,0.8834,0.47992],"maxG":20}},"compound":{"std":{"start":5,"lives":3,"pLand":0.05,"amtV":[0.2,0.5,1,2,5],"amtW":[48.17348,30,15.79149,4.66972,1.3653],"startRung":0},"bailout":{"start":5,"lives":3,"pLand":0.04,"amtV":[2,3,5,10,15],"amtW":[33.20679,28.03447,20.71728,12.11039,5.93107],"startRung":8},"nat":{"start":5,"lives":3,"pLand":0.034,"amtV":[0.2,0.5,1,2,5],"amtW":[48.17348,30,15.79149,4.66972,1.3653],"startRung":0}},"blind":{"rocks":0.80316,"takeover":0.15684,"compound":0.04},"bailout":{"max":0.005,"top":0.133},"takeoverBuy":{"spins":8,"st":0.45,"wildW":6,"contractW":[82,16,2],"maxStrike":7,"pRet":0.03,"retSpins":5,"maxRet":3,"openP":0,"openN":1,"gold":{"v":[2,3,4,5,10,25,50,100],"w":[47.86102,24,13.03475,7.54054,4.28185,1.91853,0.8834,0.47992],"maxG":20},"alt":{"p":0.28317,"set":{"contractW":[70,26,4],"floor":250}}}},"maxOdds":{"at":"2026-12-05T23:06:02.768Z","hash":"952ca9cf1a866748","rocksNat":{"caps":0,"n":70000000,"p":0,"lo":0,"hi":2.8571428571428572e-8,"notSeen":true},"rocksBuy":{"caps":54,"n":300000020,"p":1.799999880000008e-7,"lo":1.319899922421169e-7,"hi":2.3467664998010696e-7},"rocksBlind":{"caps":28,"n":120000008,"p":2.3333331777777882e-7,"lo":1.4690544737819353e-7,"hi":3.364278537329197e-7},"takeoverNat":{"caps":15055,"n":50000000,"p":0.0003011,"lo":0.00029629020632459147,"hi":0.00030594979367540856},"takeoverBuy":{"caps":55302,"n":360000024,"p":0.00015361665642555625,"lo":0.00015233632041499086,"hi":0.00015490254799130682},"compoundNat":{"caps":2176,"n":70000000,"p":0.00003108571428571429,"lo":0.000029779581061268936,"hi":0.00003242041893873106},"compoundBuy":{"caps":342257,"n":420000028,"p":0.0008148975647211147,"lo":0.0008121674372707791,"hi":0.0008176324540758948},"bailoutTop":{"caps":7838,"n":60000004,"p":0.00013063332462444504,"lo":0.00012774126380667394,"hi":0.00013355871877332722},"bullCapM":[0,0,0,0,0,0,0,0,0,0,0.00000394,0.00222686],"spin":3.470146506507513e-7,"tip":0.0000017379041621743433,"bull":0.0000022544077605592244,"rocks":1.799999880000008e-7,"takeover":0.00015361665642555625,"compound":0.0008148975647211147,"blind":0.00005687654297013523,"bailout":0.0050173742321750515,"spinRoads":{"rocks":0,"takeover":2.7372725904090906e-7,"compound":2.328739160984221e-8,"wake":5e-8}},"modes":[{"name":"BASE","label":"Spin","cost":1,"rtp":0.975,"maxWin":33333,"maxOneIn":2881723,"hitOneIn":5.55},{"name":"TIP","label":"Insider Tip","cost":3,"rtp":0.975,"maxWin":33333,"maxOneIn":575406,"hitOneIn":5.19},{"name":"BULL","label":"Bull Run","cost":50,"rtp":0.975,"maxWin":33333,"maxOneIn":443576,"hitOneIn":1.08},{"name":"ROCKS","label":"On The Rocks","cost":100,"rtp":0.975,"maxWin":33333,"maxOneIn":5555556,"hitOneIn":1.03},{"name":"BLIND","label":"Blind Trust","cost":150,"rtp":0.975,"maxWin":33333,"maxOneIn":17582,"hitOneIn":1.02},{"name":"TAKEOVER","label":"Hostile Takeover","cost":250,"rtp":0.975,"maxWin":33333,"maxOneIn":6510,"hitOneIn":1},{"name":"COMPOUND","label":"Compound Interest","cost":500,"rtp":0.975,"maxWin":33333,"maxOneIn":1227,"hitOneIn":1},{"name":"BAILOUT","label":"Bank Bailout","cost":1000,"rtp":0.975,"maxWin":33333,"maxOneIn":199,"hitOneIn":7.23}]};
 const AUDIO={"pad":0.25,"cues":{"musicBase":{"f":"musicBase","bus":"music","loop":57.797982},"musicBonus":{"f":"musicBonus","bus":"music","loop":28.798571},"musicCompound":{"f":"musicCompound","bus":"music","loop":51.205102},"spin":{"bus":"sfx","gain":0.5,"f":"spin"},"reelStop":{"bus":"sfx","gain":0.7,"f":"reelStop"},"scatter1":{"bus":"sfx","gain":0.9,"f":"scatter1"},"scatter2":{"bus":"sfx","gain":0.9,"f":"scatter2"},"scatter3":{"bus":"sfx","gain":1,"f":"scatter3"},"tickerStop":{"bus":"sfx","gain":0.9,"f":"tickerStop"},"tickerBig":{"bus":"sfx","gain":0.9,"duck":2,"f":"tickerBig"},"bonusTrigger":{"bus":"sfx","gain":1,"duck":4,"f":"bonusTrigger"},"tier1":{"bus":"sfx","gain":0.9,"rate":1,"duck":3.2,"f":"tier1"},"tier2":{"bus":"sfx","gain":0.92,"rate":1.122,"duck":3,"f":"tier1"},"tier3":{"bus":"sfx","gain":0.95,"rate":1.26,"duck":2.8,"f":"tier1"},"tier4":{"bus":"sfx","gain":1,"rate":1.498,"duck":2.4,"f":"tier1"},"tier5":{"bus":"sfx","gain":1,"duck":3.6,"f":"tier5"},"maxWin":{"bus":"sfx","gain":1,"duck":8.3,"f":"maxWin"},"iceMelt":{"bus":"sfx","gain":0.8,"f":"iceMelt"},"lastIce":{"bus":"sfx","gain":0.9,"duck":1,"f":"lastIce"},"bailout":{"bus":"sfx","gain":1,"duck":2.2,"f":"bailout"},"click":{"bus":"sfx","gain":0.35,"f":"click"},"brick":{"bus":"sfx","gain":0.8,"f":"brick"},"riser":{"bus":"sfx","gain":0.5,"synth":"riser"},"heart":{"bus":"sfx","gain":0.7,"synth":"heart"},"lineWin":{"bus":"sfx","gain":0.45,"synth":"pluck"},"count":{"bus":"sfx","gain":0.18,"synth":"tick"},"countEnd":{"bus":"sfx","gain":0.5,"synth":"bell"},"stamp":{"bus":"sfx","gain":0.8,"synth":"thud"},"glassLand":{"bus":"sfx","gain":0.6,"synth":"clink"},"glassCall":{"bus":"sfx","gain":0.5,"synth":"bell"},"contract":{"bus":"sfx","gain":0.9,"synth":"thud"},"strike":{"bus":"sfx","gain":0.6,"synth":"scratch"},"chequeLand":{"bus":"sfx","gain":0.6,"synth":"paper"},"rung":{"bus":"sfx","gain":0.4,"synth":"rung"},"lifeLost":{"bus":"sfx","gain":0.6,"synth":"drop"},"nearMiss":{"bus":"sfx","gain":0.45,"synth":"drop"},"whoosh":{"bus":"sfx","gain":0.5,"synth":"whoosh"},"envelope":{"bus":"sfx","gain":0.8,"synth":"paper"},"vault":{"bus":"sfx","gain":0.8,"synth":"vault"},"formTease":{"bus":"sfx","gain":0.38,"synth":"rung"}},"v":"ab30e723"};
 const STAKE_BUILD=false;
@@ -397,16 +397,20 @@ const AUTO_COUNTS = [10, 25, 50, 100];
 const SPEED_KEY = 'onepct.speed', SOUND_KEY = 'onepct.sound';
 const CFG = {
   // the local play build only (the engine in the page stands in for the server): bet levels and opening balance, in RGS units
-  bets: [20, 40, 100, 200, 500, 1000, 2000, 5000, 10000].map(c => c * API / 100),
+  bets: [20, 40, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000].map(c => c * API / 100),
   startBet: API, startBalance: 1000 * API,
   // timing per speed (ms): first reel stop, gap between reels, hold on a win, time per line when lines are shown in turn,
   // how long a timed card stays, pause between autoplay rounds, one beat of a bonus (a glass landing, a strike, a respin).
   // Reel feel: per = one symbol of travel, wind = the wind-up, bounce = the landing, antic = the extra run of an anticipation reel,
   // tick = how long the Ticker takes to slow and stamp before the first reel may stop. Turbo and super turbo shorten all of it.
+  // Phase K retune (Oz: "the spins run at like 5000% speed, there's no anticipation"). Normal: five reels rest in about 2.2 s, one
+  // by one (was 1.46 s: first 700, step 190). Turbo: about 0.95 s (was 0.65 s). Super turbo: about 0.45 s and every reel still lands by
+  // itself (was 0.17 s, all five at once: step 0). The win hold and the bonus beat are a little longer at every speed. Anticipation:
+  // as long as before on normal (1500) and turbo (700) but each further reel adds 30% (was 22%), none on super turbo (antic 0: was 300).
   SPEED: [
-    { name: 'normal', first: 700, step: 190, hold: 1150, each: 620, card: 2600, gap: 260, beat: 420, per: 52, wind: 110, bounce: 170, antic: 1500, tick: 900 },
-    { name: 'turbo', first: 330, step: 80, hold: 620, each: 0, card: 1200, gap: 120, beat: 200, per: 44, wind: 60, bounce: 110, antic: 700, tick: 420 },
-    { name: 'super turbo', first: 170, step: 0, hold: 330, each: 0, card: 700, gap: 40, beat: 90, per: 40, wind: 0, bounce: 80, antic: 300, tick: 170 }
+    { name: 'normal', first: 1000, step: 300, hold: 1350, each: 620, card: 2600, gap: 300, beat: 480, per: 52, wind: 110, bounce: 170, antic: 1500, tick: 900 },
+    { name: 'turbo', first: 450, step: 110, hold: 700, each: 0, card: 1200, gap: 140, beat: 240, per: 44, wind: 60, bounce: 110, antic: 700, tick: 420 },
+    { name: 'super turbo', first: 250, step: 45, hold: 380, each: 0, card: 700, gap: 50, beat: 120, per: 40, wind: 0, bounce: 80, antic: 0, tick: 170 }
   ],
   // the five win tiers: a win of this many times the bet and up, and its name. The max win is its own moment on top of these.
   TIERS: [[10, 'Comfortable'], [50, 'Wealthy'], [250, 'Filthy Rich'], [1000, 'Old Money'], [5000, 'The 1 Percent']],
@@ -441,7 +445,7 @@ const CFG = {
     // no ledge. The man sits above the board, behind it: his heels rest on the frame's top rail left of the Ticker plaque (his body is to
     // the right of his heels, so this is the side that lets him be big), his chair goes down behind the top right corner. Logo top left.
     // heelFrom / heelTo: where on the frame (fractions of its width) the left heel may sit: the shoulder of the top left corner block.
-    port: { frameW: 1030, pad: 14, manW: 1040, lift: 1.5, heelFrom: 0.125, heelTo: 0.166, logo: { x: 20, y: 16, w: 330 }, band: { minPx: 84, top: 30, pad: 10, maxW: .86 }, up: 0.35, sideMin: 150, bonusPx: 118, low: 0.2, lowMax: 40 },   // Phase E: bonusPx = window px the bonus readouts take under the row of buttons. low, lowMax: the share of the spare height (and its cap, px) left under the buttons; the rest is sky above him   // sideMin: art pixels kept free under the bar for the side buttons; only a window squarer than about 9:14 feels it
+    port: { frameW: 1030, pad: 14, manW: 1040, lift: 1.5, heelFrom: 0.125, heelTo: 0.166, logo: { x: 20, y: 16, w: 330 }, band: { minPx: 84, top: 30, pad: 10, maxW: .86 }, up: 0.35, sideMin: 150, bonusPx: 118, low: 0.2, lowMax: 14 },   // Phase L: lowMax 14, was 40 (the floor under the row of keys was empty)   // Phase E: bonusPx = window px the bonus readouts take under the row of buttons. low, lowMax: the share of the spare height (and its cap, px) left under the buttons; the rest is sky above him   // sideMin: art pixels kept free under the bar for the side buttons; only a window squarer than about 9:14 feels it
     LOOT_ABOVE: 2.2,                               // the easter egg shows only on windows wider than this (a landscape phone is about 2.17)
     // THE EASTER EGG: his loot on the office floor, only where a very wide window shows office left and right of the fit box.
     // x is art pixels outward from the box edge (left side) or from his chair (right side), h is the piece's height in man heights,
@@ -470,6 +474,12 @@ const CFG = {
     // PHASE H 2. The painted deck between the buy key and the spin key. fill: its width as a share of the gap between the two keys;
     // maxH: never taller than this share of the bar; cy: its middle, as a share of the bar's height.
     DECK: { roomy: { fill: .984, maxH: .8, cy: .5 }, small: { fill: .96, maxH: .86, cy: .5 } },
+    // PHASE L. THE KEY ROW (63-layout.js): the keys that stand outside the bar on a phone or a small popout, as stone tiles TAP px square.
+    // gap: px between two tiles (wide). under: px between the bar and the row (tall). edge: px kept free at the window's left edge (wide).
+    // line: the row's middle against the bar's middle, as a share of the bar's height (wide). padX, padY: how far the picture of the
+    // balance well reaches past the well's box in the deck art (shares of the deck), so its gold edge is in the patch.
+    // cue: the share of the bet well's width its arrow tab takes at the right end (phones).
+    KIT: { gap: 6, under: 7, edge: 6, line: .02, padX: .006, padY: .03, cue: .2, seat: 1.5, hang: 6 },
     // PHASE E, phones. TAP: every button is at least this many px to touch. TICK_PX: the Ticker tape's text is never smaller than this on
     // screen (TAPE_EM: the tape's size as a share of the Ticker's font). TILE_PX: autoplay and speed are drawn at least this big on a small
     // wide window, up to TILE_MAX times their size in the art; TILE_TOP: their top edge in the bar (art units) when they are drawn bigger.
@@ -565,9 +575,13 @@ const fmtX = x => (+x).toLocaleString('en-US', { minimumFractionDigits: (+x >= 1
 const fmtPlain = n => (+n).toLocaleString('en-US', { maximumFractionDigits: 2 });
 const multText = v => (v == null || +v <= 1 ? '' : 'x' + v);   // a plain glass or cheque shows no multiplier
 
-// One clock for every pause. A skip (tap, Spin, Space while a spin plays) shortens the pauses already running; FAST drops them.
-// skipAll: the player skipped, the rest of this round's show runs short. ff: a resumed round is being set up to where it was, nothing shows.
-const Time = { slam: false, pause: false, skipAll: false, ff: false };
+// One clock for every pause. A skip (Spin or Space while a spin plays; a tap on the reels with a mouse) shortens the pauses already
+// running; FAST drops them. Phase K: a skip is for the step on screen only. The director clears slam at every new beat (a bonus spin,
+// its feature beats, its win, a card), so one tap can never run a whole bonus short. guard: until this time a skip is ignored (set
+// when a card closes and when a bonus triggers, so the tap that closed the card cannot also slam what comes next).
+// ff: a resumed round is being set up to where it was, nothing shows.
+const Time = { slam: false, pause: false, ff: false, guard: 0 };
+const beatStart = ms => { Time.slam = false; if (ms) Time.guard = performance.now() + ms; };
 async function wait(ms) {
   if (FAST || Time.ff) return;
   while (LOCAL_PAGE && Time.pause) await sleep(40);   // screenshots only (local pages): the round holds still
@@ -874,7 +888,7 @@ Board.spin = function (grid, sp, opt) {
   if (FAST || Time.slam || Time.ff) { Board.show(grid); return Promise.resolve(); }
   Board.anims = []; const jobs = []; let t = sp.first + (opt.hold || 0), scat = 0, nth = 0;
   for (let r = 0; r < R; r++) {
-    const can = opt.scat === 'three' ? scat >= 2 : opt.scat === 'every' ? (r >= 2 && scat === r) : false, slow = can && sp.antic ? sp.antic * (1 + .22 * nth) : 0;
+    const can = opt.scat === 'three' ? scat >= 2 : opt.scat === 'every' ? (r >= 2 && scat === r) : false, slow = can && sp.antic ? sp.antic * (1 + .3 * nth) : 0;
     if (slow) { t += slow; nth++; }
     const n = nth, before = scat; scat += grid[r].filter(v => v === SCAT).length; const after = scat;
     jobs.push(Board.spinReel(r, grid[r], { dur: t, slow, onSlow: opt.onSlow ? rr => opt.onSlow(rr, n) : null }, sp).then(() => { if (opt.onStop) opt.onStop(r, before, after, Time.slam); }));
@@ -1085,8 +1099,18 @@ SymFx.tick = function (now) {
 // State map: idle = idle_sleep, with idle_twitch at random every 12 to 25 s. win_small, win_big, bonus_trigger = that clip once, then
 // back to idle_sleep with a blend. max_win = max_win_wake, then max_win_hold until the next state; leaving it always goes through
 // max_win_sleep (his eyes are open only in those three clips).
-const Mascot = { state: 'idle', states: ['idle', 'win_small', 'win_big', 'win_huge', 'bonus_trigger', 'buy_react', 'brick_react', 'max_win'], back: 0, rig: null, why: 'loading', head: 0, twitch: 0, busyUntil: 0, rank: 0, awake: false };
-const MASCOT = { HEAD: 0.03, FPS: 30, X2_ABOVE: 434, SMALL: 600, MIX: 0.18, TWITCH: [9000, 18000], IDLES: ['idle_twitch', 'idle_finger_tap', 'idle_head_tilt'], RANK: { idle: 0, buy_react: 1, win_small: 1, brick_react: 2, bonus_trigger: 2, win_big: 3, win_huge: 4, max_win: 5 } };
+// Phase M (rig pass 5): bigger moves. win_tiny on a paying spin under 5x (the old small move), win_small from 5x through tier 2,
+// win_big on tier 3, win_huge on tier 4 and up and on any one spin that pays 100x and up, bonus_end when a bonus total is banked.
+// A bigger move is never cut by a smaller one (RANK). A move that is still playing when the next spin starts plays on over it;
+// a move that replaces another blends in over MIX seconds, so nothing pops. At normal speed autoplay and hold-to-spin wait for
+// a move to end (Mascot.left); in turbo and super turbo nobody waits for him.
+const Mascot = { state: 'idle', states: ['idle', 'win_tiny', 'win_small', 'win_big', 'win_huge', 'bonus_trigger', 'bonus_end', 'buy_react', 'brick_react', 'max_win'], back: 0, rig: null, why: 'loading', head: 0, twitch: 0, busyUntil: 0, rank: 0, awake: false };
+const MASCOT = { HEAD: 0.05 /* Phase M: the canvas's air above him. In win_big his hair rises 39 art px, 2 px short of the old 0.03 on a laptop */, AIR: 0.03 /* what the tall layout keeps free above him for the logo band, as before */, FPS: 30, X2_ABOVE: 434, SMALL: 600, MIX: 0.18, TWITCH: [9000, 18000], IDLES: ['idle_twitch', 'idle_finger_tap', 'idle_head_tilt'], WAIT_MAX: 3500,
+  RANK: { idle: 0, win_tiny: 1, buy_react: 2, win_small: 2, brick_react: 3, bonus_trigger: 3, bonus_end: 3, win_big: 4, win_huge: 5, max_win: 6 },
+  // how long each state is held before it goes back to idle by itself: never shorter than its clip (lengths are read from the rig file)
+  HOLD: { win_tiny: 1300, win_small: 1800, win_big: 4000, win_huge: 4600, bonus_trigger: 5000, bonus_end: 3000, buy_react: 1500, brick_react: 3200 } };
+// ms left of a reaction that is playing now (0 at rest, during his small idle moves, and while he is awake in a max win)
+Mascot.left = function () { const r = Mascot.rig; if (!r || Mascot.awake || !Mascot.rank || r.paused || r.frozen) return 0; return Math.max(0, Math.min(MASCOT.WAIT_MAX, Mascot.busyUntil - performance.now())); };
 Mascot.init = function () {
   $('manBase').src = artUrl('man'); $('manShoes').src = artUrl('man'); document.documentElement.style.setProperty('--man-pic', `url(${artUrl('man')})`); Mascot.set('idle');
   const still = why => { Mascot.why = why; trace('mascotStill', why); };
@@ -1155,7 +1179,7 @@ Mascot.geom = function () {
   return { u, head, left: -R0.crop[0] * u, top: -R0.crop[1] * u - head, w: R0.of[0] * u, h: R0.of[1] * u + head };
 };
 Mascot.fit = function () {
-  if (!RIG.man) return; const g = Mascot.geom(); Mascot.head = g.head; const r = Mascot.rig; if (!r || !g.u) return;
+  if (!RIG.man) return; const g = Mascot.geom(); Mascot.head = g.head; Mascot.air = g.head * MASCOT.AIR / MASCOT.HEAD; const r = Mascot.rig; if (!r || !g.u) return;
   if (Mascot.wantSet() !== r.key && !Mascot._swap) { Mascot._swap = true; Mascot.mount().catch(() => 0).then(() => { Mascot._swap = false; }); }
   const dpr = Mascot.dpr(), s = (Layout.s || 1) * dpr, pw = Math.max(8, Math.round(g.w * s)), ph = Math.max(8, Math.round(g.h * s));
   r.canvas.style.cssText = `left:${g.left}px;top:${g.top}px;width:${g.w}px;height:${g.h}px`;
@@ -1185,24 +1209,29 @@ Mascot.nextTwitch = function () {
 // one of his small moves at rest, with chance p (1 = now). Only while he sleeps and nothing else is playing. Display only.
 Mascot.fidget = function (p) { const q = Mascot.rig; if (!q || q.paused || q.frozen || Mascot.awake || Mascot.state !== 'idle' || performance.now() <= Mascot.busyUntil || Math.random() >= p) return false;
   const have = MASCOT.IDLES.filter(n => q.durs[n]), n = have[Math.floor(Math.random() * have.length)]; if (!n) return false;
-  q.sk.play(n, false, MASCOT.MIX); q.sk.queue('idle_sleep', true, MASCOT.MIX); q.anim = n; Mascot.busyUntil = performance.now() + q.durs[n] * 1000; trace('mascotClip', n); return true; };
+  q.sk.play(n, false, MASCOT.MIX); q.sk.queue('idle_sleep', true, MASCOT.MIX); q.anim = n; Mascot.rank = 0; Mascot.busyUntil = performance.now() + q.durs[n] * 1000; trace('mascotClip', n); return true; };
 // play the state's clip. force: also when the state did not change (a second win replays the nod)
 Mascot.show = function (name, force) {
   const r = Mascot.rig; if (!r) return; const sk = r.sk, now = performance.now(), M = MASCOT.MIX, clip = c => { r.anim = c; trace('mascotClip', c); };
-  if (name === 'max_win') { if (Mascot.awake) return; Mascot.awake = true; sk.play('max_win_wake', false, M); sk.queue('max_win_hold', true, 0); clip('max_win_wake'); Mascot.rank = 5; Mascot.busyUntil = Infinity; return; }
+  if (name === 'max_win') { if (Mascot.awake) return; Mascot.awake = true; sk.play('max_win_wake', false, M); sk.queue('max_win_hold', true, 0); clip('max_win_wake'); Mascot.rank = MASCOT.RANK.max_win; Mascot.busyUntil = Infinity; return; }
   if (Mascot.awake) {   // he is awake: every way out goes through max_win_sleep, then the clip that was asked for
     Mascot.awake = false; sk.play('max_win_sleep', false, M); clip('max_win_sleep'); let t = r.durs.max_win_sleep;
     if (name !== 'idle') { sk.queue(name, false, 0); t += r.durs[name]; }
     sk.queue('idle_sleep', true, name === 'idle' ? 0 : M); Mascot.rank = MASCOT.RANK[name]; Mascot.busyUntil = now + t * 1000; return;
   }
   if (name === 'idle') { if (now >= Mascot.busyUntil) { if (r.anim !== 'idle_sleep' && force) { sk.play('idle_sleep', true, M); clip('idle_sleep'); } Mascot.rank = 0; } return; }   // a clip that is playing finishes by itself
-  if (now < Mascot.busyUntil && MASCOT.RANK[name] < Mascot.rank) return;   // a bigger move is never cut short by a smaller one
-  if (!r.durs[name]) { const alt = { win_huge: 'win_big', buy_react: 'win_small', brick_react: 'idle_twitch' }[name]; if (!alt || !r.durs[alt]) return; trace('mascotFallback', name + ' as ' + alt); name = alt; }
+  if (now < Mascot.busyUntil && MASCOT.RANK[name] < Mascot.rank) {   // a bigger move is never cut short by a smaller one
+    // bonus_end is the one move that waits its turn: it plays when the bigger move ends, if the game has not moved on by then
+    if (name === 'bonus_end') { clearTimeout(Mascot.later); Mascot.later = setTimeout(() => { if (Mascot.state === 'bonus_end') Mascot.show('bonus_end'); }, Mascot.busyUntil - now + 30); }
+    return; }
+  if (now < Mascot.busyUntil && r.anim === name && !force) return;   // the same move is not started again while it plays (a win and its tier card both ask for it)
+  if (!r.durs[name]) { const alt = { win_huge: 'win_big', win_tiny: 'win_small', buy_react: 'win_small', brick_react: 'idle_twitch' }[name]; if (!alt || !r.durs[alt]) return; trace('mascotFallback', name + ' as ' + alt); name = alt; }
   sk.play(name, false, M); sk.queue('idle_sleep', true, M); clip(name); Mascot.rank = MASCOT.RANK[name]; Mascot.busyUntil = now + r.durs[name] * 1000;
 };
 // hold: ms after which the state goes back to idle by itself (0 = stays until the next call)
 Mascot.set = function (name, hold) {
   if (!Mascot.states.includes(name)) { trace('mascotUnknown', name); return; }
+  const r0 = Mascot.rig; if (hold && r0 && r0.durs[name]) hold = Math.max(hold, r0.durs[name] * 1000 + 100);   // a hold always covers its clip
   clearTimeout(Mascot.back); if (hold) Mascot.back = setTimeout(() => Mascot.set('idle'), hold);
   const same = name === Mascot.state && $('man').dataset.state === name;
   if (!same) { Mascot.state = name; $('man').dataset.state = name; trace('mascot', name); }
@@ -1217,6 +1246,8 @@ Mascot.heels = function () {
 };
 // freeze him on one frame of one clip (seconds), or let him go again
 Mascot.seek = function (anim, t) { const r = Mascot.rig; if (!r) return false; r.frozen = true; r.sk.play(anim, false, 0); r.sk.update(t); r.app.render(); r.anim = anim; return true; };
+// for the checks: play one clip of the file now, in the running player, at its own speed, then back to sleep (max_win_hold: 2 s of the loop)
+Mascot.demo = function (n) { const r = Mascot.rig; if (!r || !r.durs[n]) return 0; r.frozen = false; const loop = n === 'max_win_hold'; r.sk.play(n, loop, 0); if (!loop) r.sk.queue('idle_sleep', true, 0); r.anim = n; r.last = 0; Mascot.rank = 9; Mascot.busyUntil = performance.now() + r.durs[n] * 1000; return r.durs[n]; };
 Mascot.resume = function () { const r = Mascot.rig; if (!r) return; r.frozen = false; Mascot.awake = false; Mascot.busyUntil = 0; Mascot.rank = 0; r.sk.play('idle_sleep', true, 0); r.anim = 'idle_sleep'; r.last = 0; };
 Mascot.info = function () {
   const r = Mascot.rig, c = r ? r.canvas.getBoundingClientRect() : null;
@@ -1261,13 +1292,17 @@ Layout.plan = function (port, small) {
   const fit = { x0: -over, y0: 0, x1: G.fit.w + over, y1: G.fit.h };
   return { fit, frame: F, hud, ledge, man, logo: lg, floorY, k, topAt, over };
 };
+// the window's safe area (a phone's notch and round corners), px. Read from CSS env() through a probe that is never shown.
+Layout.safe = function () { let p = Layout._safe; if (!p) { p = Layout._safe = el('i', '', document.body); p.style.cssText = 'position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)'; }
+  const c = getComputedStyle(p); return { t: parseFloat(c.paddingTop) || 0, r: parseFloat(c.paddingRight) || 0, b: parseFloat(c.paddingBottom) || 0, l: parseFloat(c.paddingLeft) || 0 }; };
 Layout.apply = function () {
   const vw = innerWidth, vh = innerHeight, G = CFG.GROUP, port = vw / vh < 1, L = Layout.plan(port, Math.min(vw, vh) < G.fit.chairMin), fit = L.fit, fw = fit.x1 - fit.x0, fh = fit.y1 - fit.y0;
   // tall: room is kept under the bar for the row of buttons (Phase D: a 3:4 tablet cut them off; Phase E: the row is 44 px high on screen)
   const TAP = G.TAP, s0 = vw / fw, rowU = port ? TAP / s0 + G.side.gap * 2 + 10 / s0 : 0, s = Math.min(s0, vh / (fh + (port ? Math.max(G.port.sideMin, rowU) : 0))), tx = (vw - fw * s) / 2 - fit.x0 * s;
   // tall (Phase E): the group stands low, so the Spin button is under the thumb. Under the bar there is the row of buttons and, while a
   // bonus plays, its readouts: the group then stands higher by their height. That move happens under a full-screen moment.
-  const under = port ? (TAP + G.side.gap * 2 * s + 10) + (Bonus.t ? G.port.bonusPx : 0) : 0, free = vh - fh * s - under;
+  // Phase L: the row of keys under the bar is there only where autoplay and speed do not fit the bar (phones). A tablet keeps no empty row.
+  const under = port ? (ART.hudAuto.h * L.k * s >= G.TILE_OUT ? 10 : TAP + G.KIT.under * 2 + 10) + (Bonus.t ? G.port.bonusPx : 0) : 0, free = vh - fh * s - under;
   let ty = (port ? Math.max(0, free - Math.min(G.port.lowMax, Math.max(0, free) * G.port.low)) : (vh - fh * s) * 0.5) - fit.y0 * s;
   // THE OFFICE: it fills the window, bottom aligned. The group's floor line must be on the office floor: if the window is taller than the
   // group, the group slides down a little to stand on it, and only if that is not enough the office is made bigger.
@@ -1297,28 +1332,54 @@ Layout.apply = function () {
   // the panel's middle slice stretches to fill what is left. The total is exactly the frame's outer width.
   const H = L.hud, k = L.k, srcW = ART.hudArrow.of[0]; box($('hud'), H.x, H.y, H.w, H.h);
   const fromL = a => a.x * k, fromR = a => H.w - (srcW - a.x) * k, part = (e, a, x) => box(e, x, a.y * k, a.w * k, a.h * k);
-  part($('bBuy'), ART.hudBuy, fromL(ART.hudBuy)); part($('bSpin'), ART.hudSpin, fromR(ART.hudSpin));
+  // Phase L: THE KEY ROW. Where the bar's own autoplay and speed tiles would be drawn under TILE_OUT px (phones, small popouts) they
+  // leave the bar, and the spin key moves to the bar's right end, into the room they had: no blank stone is left beside it.
+  // (A very small wide popout, 400x225, has no room left of the bar for two tiles: there the keys stay where they were, 44 px to touch.)
+  const small = s < CFG.COMPACT_BELOW, kit = ART.hudAuto.h * k * s < G.TILE_OUT && (port || 2 * (G.TAP + G.KIT.gap) <= H.x * s + tx - G.KIT.edge), spinX = fromR(ART.hudSpin) + (kit && port ? (srcW - ART.hudSpin.x - ART.hudSpin.w) * k : 0);
+  part($('bBuy'), ART.hudBuy, fromL(ART.hudBuy)); part($('bSpin'), ART.hudSpin, spinX);
   // AUTOPLAY AND SPEED (Phase E, phones). They are loose tiles of the bar. On a small wide window they are drawn bigger, growing over the
   // blank ledge to their right and a little under the bar, never over its top edge (his heels are there). On a tall window they leave
   // the bar and stand at the right end of the row of buttons under it, TAP px square. Their touch area is TAP px in every case (CSS).
-  { const A = ART.hudAuto, T = ART.hudTurbo, tap = TAP / s, hud = $('hud'); hud.style.setProperty('--tap', tap + 'px'); document.documentElement.style.setProperty('--tap', tap + 'px');
-    if (port) { const y = H.h + G.side.gap, g = G.side.gap * .5; box($('bAuto'), H.w - tap * 2 - g, y, tap, tap); box($('bTurbo'), H.w - tap, y, tap, tap); Layout.tiles = { w: tap * 2 + g * 2, f: tap / (A.h * k) }; }
-    else { const sx = G.side.x - (L.over || 0), colW = F.x - sx - G.side.gap, g = G.side.gap * .5, wA = tap * A.w / A.h, wT = tap * T.w / T.h, out = A.h * k * s < G.TILE_OUT && colW >= wA + wT + g;
-      if (out) { const x0 = sx - H.x + (colW - wA - wT - g) / 2, y = G.side.bottom - tap - H.y; box($('bAuto'), x0, y, wA, tap); box($('bTurbo'), x0 + wA + g, y, wT, tap); Layout.tiles = { w: 0, f: tap / (A.h * k), out: true, rowH: tap + G.side.gap * .6 }; }
-      else { const f = Math.max(1, Math.min(G.TILE_MAX, G.TILE_PX / (A.h * k * s))), y0 = f > 1 ? Math.min(A.y * k, G.TILE_TOP) : A.y * k, h = A.h * k * f;
-        box($('bAuto'), fromR(A), y0, A.w * k * f, h); box($('bTurbo'), fromR(T), f > 1 ? y0 + h * .98 : T.y * k, T.w * k * f, T.h * k * f); Layout.tiles = { w: 0, f }; } }
-    hud.classList.toggle('tiles-out', port || !!Layout.tiles.out);
-    { const x = Math.min(fromR(A), fromR(T)); box($('tilePlug'), x, A.y * k, H.w - x, (T.y + T.h - A.y) * k); } }   /* where the two tiles were, the bar ends in a blank stone block: it stays exactly as wide as the frame */
+  const A = ART.hudAuto, T = ART.hudTurbo, tap = TAP / s, hudE = $('hud'); hudE.style.setProperty('--tap', tap + 'px'); document.documentElement.style.setProperty('--tap', tap + 'px');
+  if (!kit) { const f = Math.max(1, Math.min(G.TILE_MAX, G.TILE_PX / (A.h * k * s))), y0 = f > 1 ? Math.min(A.y * k, G.TILE_TOP) : A.y * k, h = A.h * k * f;
+    box($('bAuto'), fromR(A), y0, A.w * k * f, h); box($('bTurbo'), fromR(T), f > 1 ? y0 + h * .98 : T.y * k, T.w * k * f, T.h * k * f); Layout.tiles = { f }; }
+  hudE.classList.toggle('tiles-out', kit); hudE.classList.toggle('kit', kit && small);
   // Phase H 2: THE PAINTED DECK (art round 6) stands between the buy key and the spin key, in place of the three stone panel slices
   // and the CSS deck. One picture for roomy windows (three wells over four key seats), one for small ones (menu, balance, sound over
   // bet, win). Each readout and key is laid on its well or seat by the box the art gives (shares of the deck).
-  const small = s < CFG.COMPACT_BELOW, DK = small ? ART.deckPhone : ART.deckDesk, DC = small ? G.DECK.small : G.DECK.roomy;
-  { const g0 = fromL(ART.hudBuy) + ART.hudBuy.w * k, g1 = fromR(ART.hudSpin), asp = DK.w / DK.h; let dw = (g1 - g0) * DC.fill, dh = dw / asp; if (dh > H.h * DC.maxH) { dh = H.h * DC.maxH; dw = dh * asp; }
-    box($('panel'), (g0 + g1) / 2 - dw / 2, H.h * DC.cy - dh / 2, dw, dh); if ($('iDeck').dataset.k !== DK.f) { $('iDeck').dataset.k = DK.f; $('iDeck').src = artUrl(small ? 'deckPhone' : 'deckDesk'); }
-    for (const [id, key] of [['roBal', 'bal'], ['roBet', 'bet'], ['roWin', 'win'], ['bInfo', 'menu'], ['bBet', 'minus'], ['bBetUp', 'plus'], ['bSound', 'sound']]) { const b = DK[key], st = $(id).style; if (!b) continue; st.left = b[0] * 100 + '%'; st.top = b[1] * 100 + '%'; st.width = b[2] * 100 + '%'; st.height = b[3] * 100 + '%'; } }
-  const SI = G.SPIN_ICON; box($('spinIcon'), H.w - (srcW - SI.x0) * k, SI.y0 * H.h, (SI.x1 - SI.x0) * k, (SI.y1 - SI.y0) * H.h);
+  const DK = small ? ART.deckPhone : ART.deckDesk, DC = small ? G.DECK.small : G.DECK.roomy, panelBox = {};
+  { const g0 = fromL(ART.hudBuy) + ART.hudBuy.w * k, g1 = spinX, asp = DK.w / DK.h; let dw = (g1 - g0) * DC.fill, dh = dw / asp; if (dh > H.h * DC.maxH) { dh = H.h * DC.maxH; dw = dh * asp; }
+    panelBox.x = (g0 + g1) / 2 - dw / 2; panelBox.y = H.h * DC.cy - dh / 2; panelBox.w = dw; panelBox.h = dh;
+    box($('panel'), panelBox.x, panelBox.y, dw, dh); if ($('iDeck').dataset.k !== DK.f) { $('iDeck').dataset.k = DK.f; $('iDeck').src = artUrl(small ? 'deckPhone' : 'deckDesk'); }
+    for (const [id, key] of [['roBal', 'bal'], ['roBet', 'bet'], ['roWin', 'win'], ['bInfo', 'menu'], ['bBet', 'minus'], ['bBetUp', 'plus'], ['bSound', 'sound']]) { const b = DK[key], e = $(id), st = e.style; e.classList.remove('tile'); if (!b) continue; st.left = b[0] * 100 + '%'; st.top = b[1] * 100 + '%'; st.width = b[2] * 100 + '%'; st.height = b[3] * 100 + '%'; } }
+  // Phase L, THE KEY ROW. Out of the bar, every key is a stone tile TAP px square, drawn that big, and the tiles stand in one row.
+  // On a phone (the small deck) the menu and sound keys leave the deck's two small seats (32 by 18 px on screen) and join the row, and
+  // the deck's first row becomes one long balance well (the seats are painted over by the balance well itself, stretched: #deckFix).
+  // Tall: the row runs under the bar from end to end, with bet down and bet up in it. Wide: it stands on the bar's own line, left of
+  // the buy key; where the window has no room for four in a line, two rows of two with the lower row on the bar's line.
+  Layout.betCue = small && !STAKE.replay ? DK.bet[2] * panelBox.w * G.KIT.cue : 0; $('roBet').style.paddingRight = Layout.betCue ? Layout.betCue + 'px' : '';   // the bet well's arrow tab (CSS): the value keeps clear of it (UI.fit)
+  { const fix = $('deckFix'), kitS = kit && small; fix.hidden = !kitS;
+    if (kitS) { const m = DK.menu, b = DK.bal, so = DK.sound, px = G.KIT.padX, py = G.KIT.padY, x0 = m[0] - px, x1 = so[0] + so[2] + px, cw = b[2] + 2 * px, ch = b[3] + 2 * py, st = fix.style;
+      st.left = x0 * 100 + '%'; st.top = (b[1] - py) * 100 + '%'; st.width = (x1 - x0) * 100 + '%'; st.height = ch * 100 + '%'; st.backgroundImage = `url(${artUrl('deckPhone')})`;
+      st.backgroundSize = `${100 / cw}% ${100 / ch}%`; st.backgroundPosition = `${(b[0] - px) / (1 - cw) * 100}% ${(b[1] - py) / (1 - ch) * 100}%`;
+      const rb = $('roBal').style; rb.left = (x0 + px) * 100 + '%'; rb.width = (x1 - x0 - 2 * px) * 100 + '%'; }
+    if (kit) { const keys = (small ? (port ? ['bInfo', 'bSound', 'bBet', 'bBetUp', 'bAuto', 'bTurbo'] : ['bInfo', 'bSound', 'bAuto', 'bTurbo']) : ['bAuto', 'bTurbo']).filter(id => !$(id).hidden && !(STAKE.replay && /^(bAuto|bBet|bBetUp)$/.test(id))), n = keys.length, g = G.KIT.gap / s, pos = [];
+      let top = 0, rowH = 0;
+      if (port) { const y = H.h + G.KIT.under / s; top = y; rowH = G.KIT.under / s + tap; for (let i = 0; i < n; i++) pos.push([n > 2 ? i * (H.w - tap) / (n - 1) : H.w - (n - i) * tap - (n - 1 - i) * g, y]); }
+      else { // THE FOOTREST STONE IS THE SPEED KEY. The blank stone beside Spin (his shoes rest on its top edge) read as a broken button.
+        // Where its face has room for a whole key under his soles, the speed key sits on it. The other keys stand left of the buy key.
+        const LG = L.ledge, fx0 = spinX + ART.hudSpin.w * k, fx1 = LG.x + LG.w - H.x, fy = L.topAt ? Math.max(L.topAt(H.x + fx0), L.topAt(LG.x + LG.w)) - H.y : 0, seat = (G.KIT.seat + 2 + 5.5 * s) / s /* clear of his soles: they may lie a few px over the stone's top edge */, hang = G.KIT.hang / s /* the key may reach this far under the bar, like the two keys on a laptop */,
+          onLedge = keys.includes('bTurbo') && !!L.topAt && fx1 - fx0 >= tap + G.KIT.seat / s && H.h + hang - fy - seat >= tap, row = onLedge ? keys.filter(id => id !== 'bTurbo') : keys;
+        const SA = Layout.safe(), edge = (Math.max(G.KIT.edge, SA.l) - tx) / s - H.x, one = -(row.length * (tap + g)) >= edge, yLine = (H.h - tap) / 2 + G.KIT.line * H.h, onLine = one ? row : row.filter(id => id === 'bAuto' || id === 'bTurbo'), corner = row.filter(id => !onLine.includes(id));
+        // no room for all of them in a line: autoplay and speed stay on the bar's line, menu and sound stand in the window's top right corner
+        for (const id of keys) { const i = onLine.indexOf(id), j = corner.indexOf(id); if (onLedge && id === 'bTurbo') { pos.push([fx0 + (fx1 - fx0 - tap) / 2, fy + seat + Math.max(0, (H.h - fy - seat - tap) / 2)]); continue; }
+          pos.push(i >= 0 ? [-(onLine.length - i) * (tap + g), yLine] : [(vw - Math.max(G.KIT.edge, SA.r) - tx) / s - H.x - (corner.length - j) * tap - (corner.length - 1 - j) * g, (Math.max(G.KIT.edge, SA.t) - ty) / s - H.y]); }
+        top = yLine; }
+      keys.forEach((id, i) => { const e = $(id), inPanel = e.parentNode.id === 'panel'; box(e, pos[i][0] - (inPanel ? panelBox.x : 0), pos[i][1] - (inPanel ? panelBox.y : 0), tap, tap); e.classList.toggle('tile', inPanel); });
+      Layout.tiles = { out: true, top, rowH, n, f: tap / (A.h * k) }; } }
+  const SI = G.SPIN_ICON; box($('spinIcon'), spinX + (SI.x0 - ART.hudSpin.x) * k, SI.y0 * H.h, (SI.x1 - SI.x0) * k, (SI.y1 - SI.y0) * H.h);
   $('panel').classList.toggle('small', small); $('panel').classList.toggle('inl', small); Layout.small = small;   /* small: each label beside its value where both fit (UI.fit) */ Layout.roFont = small ? Math.max(G.font.roCompact, Math.ceil(12 / s)) /* never under 12 px on screen */ : G.font.ro;
-  $('hud').style.setProperty('--bolt', G.font.bolt + 'px');
+  $('hud').style.setProperty('--bolt', Math.max(G.font.bolt, 15 / s) + 'px');   // Phase K: a speed bolt is never under 15 px wide (18 px high) on screen: on a phone it was 11 by 13
   Layout.labPx = Math.max(G.font.lab, 11.2 / s) * s;
   document.querySelectorAll('#panel .lab').forEach(e => e.style.fontSize = Math.max(G.font.lab, 11.2 / s) + 'px');
   const M = L.man, LD = L.ledge; for (const id of ['man', 'manFeet']) box($(id), M.x, M.y, M.w, M.h); box($('ledge'), LD.x, LD.y, LD.w, LD.h); Mascot.fit(); const hd = Mascot.head || 0;   /* the rig's canvas follows his box; hd = the clear air above his box for his hair in a max win */
@@ -1333,15 +1394,14 @@ Layout.apply = function () {
   document.querySelectorAll('.ro .val').forEach(e => { e.dataset.f = ''; }); if (UI.ready) UI.draw();
   // tall (Phase F): the band of sky above the group. From band.minPx of it the logo plate stands there, centred, as big as the band lets it
   // (band.top px stay free for the one-line turn hint, band.pad px of air above his hair). Under that it stays beside his shoes as before.
-  { const B = G.port.band, free = port ? ty - B.top - B.pad - hd * s : 0, big = port && free >= B.minPx; Layout.logoBand = big;
+  { const B = G.port.band, free = port ? ty - B.top - B.pad - (Mascot.air || 0) * s : 0, big = port && free >= B.minPx; Layout.logoBand = big;
     if (big) { const asp = ART.logo.w / ART.logo.h, lw = Math.min(fw * B.maxW, free / s * asp), lh = lw / asp; L.logo = { x: fit.x0 + (fw - lw) / 2, y: (B.top + free / 2 - ty) / s - lh / 2, w: lw, h: lh }; }
     document.body.classList.toggle('logo-band', big); }
   box($('logo'), L.logo.x, L.logo.y, L.logo.w, L.logo.h);
   // PHASE A: the side column (three plain buttons, and the bonus readouts while a bonus plays). Wide: left of the board under the logo.
   // Tall: under the control bar. Its text is never under 11.5 px on screen.
-  { const SD = G.side, side = $('side'), y = port ? H.y + H.h + SD.gap : L.logo.y + L.logo.h + SD.gap, room = port ? (vh - ty) / s - 10 - y : SD.bottom - y - (Layout.tiles && Layout.tiles.out ? Layout.tiles.rowH : 0);   /* wide phone: the row of autoplay and speed stands under the column */
+  { const SD = G.side, side = $('side'), TL = Layout.tiles || {}, y = port ? H.y + H.h + (TL.out ? TL.rowH + G.KIT.under / s : SD.gap) : L.logo.y + L.logo.h + SD.gap, room = port ? (vh - ty) / s - 10 - y : (TL.out ? Math.min(SD.bottom, H.y + TL.top - SD.gap * .6) : SD.bottom) - y;   /* Phase L. Tall: the readouts start under the row of keys. Wide: the column ends above the keys that stand left of the bar */
     const sx = SD.x - (L.over || 0); if (port) box(side, F.x, y, F.w, Math.max(40, room)); else box(side, sx, y, F.x - sx - SD.gap, room);
-    side.style.setProperty('--tiles', (port && Layout.tiles ? Layout.tiles.w : 0) + 'px');   /* tall: the row of buttons leaves room at its right end for autoplay and speed */
     side.style.setProperty('--ico', G.ICON_PX / s + 'px'); side.style.fontSize = Math.max(SD.font, SD.minPx / s) + 'px'; side.style.setProperty('--minpx', SD.minPx / s + 'px'); side.classList.toggle('tight', SD.minPx / s > SD.font * .8); side.classList.toggle('two', !port && (F.x - sx - SD.gap) * s >= SD.twoPx); side.classList.toggle('narrow', !port && (F.x - sx - SD.gap) * s < SD.narrowPx);   /* two: MENU and SOUND side by side, only where the column is wide enough for both labels (a 400x225 window stacks the three) */ /* tight: the small print is at its 11.5 px floor, so the lists go short */ Layout.side = { y, room, px: Math.max(SD.font, SD.minPx / s) * s }; }
   // THE EASTER EGG: his loot, part of the office, not of the group. It stands outside the fit box, so a 16:9 window never shows it.
   const loot = $('loot'); loot.innerHTML = ''; const eggs = [];
@@ -1442,7 +1502,7 @@ const stripPick = rnd => { const S0 = FORMS.STRIP, tot = Object.values(S0).reduc
 Board.spinForms = async function (cells, o) {
   const well = $('well'); let layer = $('creels'); if (!layer) { layer = el('div', '', well); layer.id = 'creels'; well.insertBefore(layer, $('cells')); }
   layer.innerHTML = ''; if (!cells.length) return { baits: 0 };
-  const sp = S.speed, C = FORMS.SPIN, B = FORMS.BAIT, cw = Board.cw, ch = Board.ch, rnd = formDice(o.seed), fast = FAST || Time.ff || Time.skipAll;
+  const sp = S.speed, C = FORMS.SPIN, B = FORMS.BAIT, cw = Board.cw, ch = Board.ch, rnd = formDice(o.seed), fast = FAST || Time.ff;
   // which of the cells that stop on nothing get a near miss: by chance, capped, never all of them
   const dead = cells.filter(c => !c.land), cap = Math.min(Math.max(0, dead.length - 1), Math.floor(cells.length * B.maxShare + .5)), rate = o.lastLife ? B.lastLife : B.rate; let baits = 0;
   for (const c of dead) { c.bait = null; if (baits < cap && rate > 0 && B.hold[sp] > 0 && rnd() < rate) { c.bait = { kind: rnd() < B.diamond ? 'diamond' : 'gold', side: rnd() < .5 ? 'above' : 'below' }; baits++; } }
@@ -1467,7 +1527,7 @@ Board.spinForms = async function (cells, o) {
     const bait = c.bait, toK = bait ? (bait.side === 'above' ? .5 : 1.5) : 1;
     const a = strip.animate([{ transform: y(n + 1) }, { transform: y(toK) }], { duration: dur, easing: slow ? 'cubic-bezier(.12,.6,.1,1)' : 'cubic-bezier(.2,.5,.3,1)', fill: 'forwards' }); r.anims = [a];
     await formsWait(dur, r);
-    if (bait && !Time.skipAll && !Time.slam) {
+    if (bait && !Time.slam) {
       r.box.classList.add('baiting'); if (o.onBait) o.onBait(c, bait.kind);
       await formsWait(hold, r);
       const b = strip.animate([{ transform: y(toK) }, { transform: y(1) }], { duration: 170, easing: 'cubic-bezier(.3,0,.6,1)', fill: 'forwards' }); r.anims.push(b); await formsWait(170, r); r.box.classList.remove('baiting');
@@ -1478,7 +1538,7 @@ Board.spinForms = async function (cells, o) {
   return { baits };
 };
 // the wait of one cell: the game clock's wait, which a skip shortens. On a skip the cell's own animations are finished at once.
-async function formsWait(ms, r) { await wait(ms); if (Time.slam || Time.skipAll) for (const x of (r.anims || [])) { try { x.finish(); } catch (e) { /* gone */ } } }
+async function formsWait(ms, r) { await wait(ms); if (Time.slam) for (const x of (r.anims || [])) { try { x.finish(); } catch (e) { /* gone */ } } }
 Board.clearForms = function () { const l = $('creels'); if (l) l.innerHTML = ''; };
 
 // ---- 65-letters.js
@@ -1617,20 +1677,30 @@ const Paint = {
 //  - glass: a reflection crosses the windows as the reels start. A far aircraft light crosses the sky now and then.
 //  - tape: after a dead spin with no Ticker stop the tape rattles on for a moment before it settles (Room.dead).
 // Lights are [x, y, colour] as shares of the office picture, so they stay on their towers at every window size (Room.place).
+// Phase L: THE BOARD'S OWN LAMPS. The frame has eight painted lamps on its side rails (two amber, two red a side). A soft glow lies on
+// each (LAMPS: x, y as shares of the frame picture, read from the art; colour o or r). They breathe at rest, run down the rails when the
+// reels start, hold with the skyline, turn gold on a win, and on a spin that pays nothing the red ones blink twice and the amber ones
+// dip. Also on a dead spin: the reflection crosses the glass back the other way, and the tape rattles on longer the longer the dead run.
+// Opacity and transform only. No symbol, no number, nothing that looks like a near miss.
 const ROOM = { L: [[.135, .35, 0], [.17, .42, 1], [.205, .38, 0], [.15, .55, 2], [.19, .6, 0], [.222, .5, 1], [.16, .7, 0], [.2, .78, 2], [.012, .45, 0], [.026, .6, 1], [.015, .75, 0],
-  [.775, .33, 0], [.795, .45, 2], [.81, .38, 0], [.785, .6, 1], [.805, .7, 0], [.92, .55, 1], [.95, .48, 0], [.975, .62, 2], [.935, .75, 0], [.985, .8, 1], [.3, .47, 0], [.33, .62, 1], [.7, .52, 0]] };
-const Room = { el: null,
+  [.775, .33, 0], [.795, .45, 2], [.81, .38, 0], [.785, .6, 1], [.805, .7, 0], [.92, .55, 1], [.95, .48, 0], [.975, .62, 2], [.935, .75, 0], [.985, .8, 1], [.3, .47, 0], [.33, .62, 1], [.7, .52, 0]],
+  LAMPS: [[.054, .3774, 'o'], [.0645, .4335, 'r'], [.0641, .518, 'r'], [.0552, .5842, 'o'], [.947, .38, 'o'], [.9348, .4345, 'r'], [.9341, .5181, 'r'], [.9458, .5842, 'o']],
+  CHAT: [520, 760, 1000, 1300] };   // how long the tape rattles on after a dead spin, ms, by the length of the dead run (1, 2, 3, 4 and more)
+const Room = { el: null, lamps: null,
   build() { const r = $('room'); if (!r) return; Room.el = r;
-    r.innerHTML = ROOM.L.map((l, i) => `<i class="rl c${l[2]}" style="left:${(l[0] * 100).toFixed(2)}%;top:${(l[1] * 100).toFixed(2)}%;--d:${(4 + (i * 37 % 50) / 10).toFixed(1)}s;--w:${(-(i * 53 % 70) / 10).toFixed(1)}s;--q:${(l[0] * .45).toFixed(2)}s"></i>`).join('') + '<i class="rp"></i><i class="rs"></i>'; },
+    r.innerHTML = ROOM.L.map((l, i) => `<i class="rl c${l[2]}" style="left:${(l[0] * 100).toFixed(2)}%;top:${(l[1] * 100).toFixed(2)}%;--d:${(4 + (i * 37 % 50) / 10).toFixed(1)}s;--w:${(-(i * 53 % 70) / 10).toFixed(1)}s;--q:${(l[0] * .45).toFixed(2)}s"></i>`).join('') + '<i class="rp"></i><i class="rs"></i>';
+    const b = $('blamps'); if (b) { Room.lamps = b; b.innerHTML = ROOM.LAMPS.map((l, i) => `<i class="bl ${l[2]}" style="left:${(l[0] * 100).toFixed(2)}%;top:${(l[1] * 100).toFixed(2)}%;--d:${(3.2 + (i * 29 % 20) / 10).toFixed(1)}s;--w:${(-(i * 41 % 30) / 10).toFixed(1)}s;--q:${((i % 4) * .07).toFixed(2)}s"></i>`).join(''); } },
   // the office picture's box in the window (from Layout.apply)
   place(x, y, w, h) { const r = Room.el; if (!r) return; r.style.left = x + 'px'; r.style.top = y + 'px'; r.style.width = w + 'px'; r.style.height = h + 'px'; },
-  set(c) { const r = Room.el; if (!r) return; r.classList.remove('run', 'hold', 'dead', 'won'); if (c && !FAST && !Time.ff) { void r.offsetWidth; r.classList.add(c); } },
+  set(c) { for (const r of [Room.el, Room.lamps]) { if (!r) continue; r.classList.remove('run', 'hold', 'dead', 'won'); if (c && !FAST && !Time.ff) { void r.offsetWidth; r.classList.add(c); } } },
   spin() { Room.set('run'); },
-  hold() { const r = Room.el; if (r && !FAST) { r.classList.remove('run'); r.classList.add('hold'); } },
+  hold() { if (FAST) return; for (const r of [Room.el, Room.lamps]) if (r) { r.classList.remove('run'); r.classList.add('hold'); } },
   won() { Room.set('won'); },
-  // a spin that paid nothing: lights go dark for a moment, and with no Ticker stop on the plate the tape rattles on before it settles
-  dead(tape) { Room.set('dead'); if (!tape || FAST || Time.ff) return; const a = Ticker.anim(), tk = $('ticker'); if (!a) return; a.playbackRate = 7; tk.classList.add('chat');
-    setTimeout(() => { tk.classList.remove('chat'); if (tk.className === '') a.playbackRate = 1; }, 520); }
+  // a spin that paid nothing: lights go dark for a moment, and with no Ticker stop on the plate the tape rattles on before it settles.
+  // streak: how many spins in a row have paid nothing (1 = this is the first)
+  dead(tape, streak) { Room.set('dead'); if (!tape || FAST || Time.ff) return; const a = Ticker.anim(), tk = $('ticker'); if (!a) return; a.playbackRate = 7; tk.classList.add('chat');
+    const ms = ROOM.CHAT[Math.max(0, Math.min(ROOM.CHAT.length - 1, (streak || 1) - 1))] * [1, .6, .35][S.speed]; trace('tapeChat', Math.round(ms));
+    clearTimeout(Room.chatT); Room.chatT = setTimeout(() => { tk.classList.remove('chat'); if (tk.className === '') a.playbackRate = 1; }, ms); }
 };
 
 // ---- 70-director.js
@@ -1715,7 +1785,7 @@ const cardName = t => { const n = $('cardName'); if (!t) { Letters.clear(n); n.t
 const cardPay = v => Letters.set($('cardPay'), fmtMoney(v), { room: cardRoom() - $('cardPayLab').offsetWidth, min: 11.5 });
 async function tierCount(o) {
   const card = $('card'), num = $('cardPay'), name = $('cardName'), to = o.count.to, tiers = tierOf(o.count.h), f = [1, .55, .3][S.speed];
-  let jump = Time.skipAll, cur = 0; tapResolve = () => { jump = true; };   // a round the player already skipped does not make them sit through the count
+  let jump = false, cur = 0; tapResolve = () => { jump = true; };   // a tap on the card jumps the count (Phase K: an earlier skip in the round no longer does)
   const setTier = (i, quiet) => { card.dataset.tier = i + 1; if (!card.classList.contains('dry') && !card.classList.contains('warm')) manReact(CFG.TIERS[i][0] * 100); if (i === 4) { Letters.clear(name); name.innerHTML = `<img class="c-logo" alt="The 1 Percent" src="${artUrl('logo')}">`; } else cardName(CFG.TIERS[i][1]); name.classList.remove('slam'); void name.offsetWidth; name.classList.add('slam'); cardLoot((i + 1) * 2 - (i === 4 ? 2 : 0)); if (i >= 2 && !card.classList.contains('star')) { card.classList.add('star'); Star.place(); setMascotState('win_big', 6000); cardName(i === 4 ? '' : CFG.TIERS[i][1]); if (i === 4) name.innerHTML = `<img class="c-logo" alt="The 1 Percent" src="${artUrl('logo')}">`; } if (!quiet) { Sfx.play('tier' + (i + 1)); CardFx.burst(12 + i * 12); } trace('tier', { tier: i + 1, name: CFG.TIERS[i][1] }); };
   const roll = async (target, ms) => { const t0 = performance.now(), from = cur; let lastTick = 0; for (;;) { const now = performance.now(), k = jump || FAST ? 1 : Math.min(1, (now - t0) / ms); cur = Math.round(from + (target - from) * (1 - Math.pow(1 - k, 1.6))); cardPay(cur); S.win = cur; UI.draw(true); if (k >= 1) break; if (now - lastTick > 70) { lastTick = now; Sfx.play('count', { rate: 1 + .5 * k }); } await new Promise(requestAnimationFrame); } };
   cardPay(0);
@@ -1782,16 +1852,18 @@ async function showCard(o) {
   $('cardSub').textContent = o.sub || ''; $('cardSub').hidden = !o.sub; $('cardNote').textContent = o.note || ''; $('cardNote').hidden = !o.note;
   const timed = !o.tap || Auto.left > 0 || TIMED();
   $('cardBtn').textContent = timed ? '' : (o.btn || 'TAP TO CONTINUE'); $('cardBtn').hidden = timed;
-  $('cardLoot').innerHTML = ''; card.className = (o.cls || '') + (/^(intro|end|tier|vault|bait|resume)/.test(o.kind || '') ? ' full' : ''); card.dataset.kind = o.kind || ''; delete card.dataset.tier; card.hidden = false; cardName(o.name); if (o.pay != null) cardPay(o.pay); trace('card', { kind: o.kind, name: o.name });
+  $('cardLoot').innerHTML = ''; card.className = (o.cls || '') + (/^(intro|end|tier|vault|bait|resume)/.test(o.kind || '') ? ' full' : ''); card.dataset.kind = o.kind || ''; delete card.dataset.tier; card.hidden = false; Card.shownAt = performance.now(); cardName(o.name); if (o.pay != null) cardPay(o.pay); trace('card', { kind: o.kind, name: o.name });
   Time.slam = false; if (o.sound) Sfx.play(o.sound); if (o.loot) cardLoot(o.loot); if (o.burst) CardFx.burst(o.burst); if (o.rain) { CardFx.rain = performance.now(); CardFx.burst(30); }
   if (card.classList.contains('star') && !o.pre) Star.place();
-  if (o.pre) await o.pre(card);
+  if (o.pre) { Card.pre = true; try { await o.pre(card); } finally { Card.pre = false; Time.slam = false; } }   // Phase K: a tap shortens the reveal only
   if (o.count) await tierCount(o);
   await holdOrTap(o.ms || spd().card * (o.tap ? 1.6 : 1), timed);
   if (o.cover) await o.cover();                      // what changes under the moment happens while it still covers the screen: no seam
   const starred = card.classList.contains('star') && o.kind !== 'max';
   card.classList.add('out'); if (!FAST) await sleep(200); card.hidden = true; card.className = ''; CardFx.rain = 0; if (starred) Star.clear();
+  beatStart(250);   // Phase K: what comes after a card starts at the chosen speed, and the tap that closed it cannot also skip it
 }
+const Card = { pre: false, shownAt: 0 };   // pre: the card is playing its own reveal (the envelope, the vault): a tap may shorten that. shownAt: when it opened
 
 // a glass on a winning line calls out the multiplier it adds
 function callGlasses(L) { let i = 0; for (const [r, h] of L.cells) { const g = Board.glasses.get(cellKey(r, h)); if (g && g.value > 1) { Board.callGlass(r, h); Sfx.play('glassCall', { note: i++ }); } } }
@@ -1800,7 +1872,9 @@ function callGlasses(L) { let i = 0; for (const [r, h] of L.cells) { const g = B
 // A win of 10x the bet and up is the loud version. defer: the readout is left for the win tier moment to roll.
 const MAN_SMALL_H = 500, MAN_BIG_H = CFG.TIERS[2][0] * 100, MAN_HUGE_H = CFG.TIERS[3][0] * 100;
 // the man's move for a win of h hundredths of the bet: under 5x he sleeps on; 5x through tier 2 the sleepy grin; tier 3 the fist pump; tier 4 and up (short of max) he half sits up
-const manReact = h => { if (h >= MAN_HUGE_H) setMascotState('win_huge', 4600); else if (h >= MAN_BIG_H) setMascotState('win_big', 4000); else if (h >= MAN_SMALL_H) setMascotState('win_small', 1800); };
+// Phase M: one: h is what ONE spin paid (not a total that a card counts up). One spin of 100x and up is win_huge too. A paying spin under 5x is win_tiny.
+const MAN_ONE_HUGE_H = 10000;
+const manReact = (h, one) => { const n = h >= MAN_HUGE_H || (one && h >= MAN_ONE_HUGE_H) ? 'win_huge' : h >= MAN_BIG_H ? 'win_big' : h >= MAN_SMALL_H ? 'win_small' : one && h > 0 ? 'win_tiny' : ''; if (n) setMascotState(n, MASCOT.HOLD[n]); };
 async function showWin(s, C, defer) {
   const sp = spd(), loud = s.pay >= LOUD_H;
   if (s.lines.length && !Time.ff) {
@@ -1812,7 +1886,7 @@ async function showWin(s, C, defer) {
     if (s.lines.length === 1) { const L = s.lines[0]; $('lines').innerHTML = ''; Board.drawLine(L, fmtMoney(C.M(L.pay))); callGlasses(L); }
     Sfx.play('lineWin', { note: loud ? 7 : 4 }); if (loud && !FAST) Board.shake();
     // the man: under 5x he sleeps on. From 5x a deeper breath and a nod. From the third win tier (250x) the smile.
-    manReact(s.pay);
+    manReact(s.pay, true);
     if (defer) await wait(sp.hold); else await Promise.all([countWin(C.M(s.total), sp.hold * .6), wait(sp.hold)]);
   } else if (!defer && C.M(s.total) !== S.win) { S.win = C.M(s.total); UI.draw(); }
   // the step's own numbers must agree with each other
@@ -1822,7 +1896,7 @@ async function showWin(s, C, defer) {
 function reelSounds(named) {
   let riser = null, lit = 0; const stopRiser = () => { if (riser) { riser(); riser = null; } };
   return { stopRiser,
-    onSlow: (r, n) => { stopRiser(); riser = Sfx.play('riser', { dur: spd().antic * (1 + .22 * (n - 1)) / 1000 + .15, note: n * 2 }); if (r === R - 1) Sfx.play('heart'); trace('anticipation', { reel: r, nth: n }); },
+    onSlow: (r, n) => { stopRiser(); riser = Sfx.play('riser', { dur: spd().antic * (1 + .3 * (n - 1)) / 1000 + .15, note: n * 2 }); if (r === R - 1) Sfx.play('heart'); trace('anticipation', { reel: r, nth: n }); },
     onStop: (r, before, after, slammed) => {
       stopRiser(); if (slammed) return; Sfx.play('reelStop', { rate: 1.06 - r * .04 });
       for (let h = 0; h < H; h++) { const e = Board.at(r, h), s = +e.dataset.s;
@@ -1844,11 +1918,14 @@ async function baseStep(s, C, round) {
   await spun; snd.stopRiser();
   if (!tk) Ticker.idle();
   const scats = Board.count(SCAT), tkWon = !!tk && s.lines.some(l => l.symbol === tk.symbol);
-  if (s.kind === 'trigger' || scats >= 3) { setMascotState('bonus_trigger', 5000); Board.mark(SCAT, 'pulse'); if (!FAST) for (let i = 0; i < scats; i++) setTimeout(() => Sfx.play('scatter3', { rate: 1 + i * .06 }), i * 90); await wait(sp.beat * 1.6); }
+  // Phase K: a trigger always gets its beat. A skip of this spin ends here, the hold-to-spin key is let go, and taps are ignored for a moment.
+  if (s.kind === 'trigger' || scats >= 3) { beatStart(250); Hold.up(); setMascotState('bonus_trigger', MASCOT.HOLD.bonus_trigger); Board.mark(SCAT, 'pulse'); if (!FAST) for (let i = 0; i < scats; i++) setTimeout(() => Sfx.play('scatter3', { rate: 1 + i * .06 }), i * 90); await wait(sp.beat * 1.6); }
   else if (scats === 2 && round.mode !== 'BAILOUT') { Board.mark(SCAT, 'miss'); Sfx.play('nearMiss', { gain: .6 }); trace('nearMiss', 'buttons'); if (!tk && !s.total) { Ticker.flash('ONE BUTTON SHORT', 'short'); trace('tease', 'one button short'); } await wait(sp.beat * .7); }
   if (tk && !tkWon && s.kind !== 'max') { Ticker.miss(tk); Board.mark(tk.symbol, 'miss'); Sfx.play('nearMiss'); trace('nearMiss', 'ticker ' + symName(tk.symbol) + ' x' + tk.mult); await wait(sp.beat * 1.1); }
   const tier = s.pay >= LOUD_H && s.kind !== 'max', price0 = (MODE[round.mode] || {}).cost || 1;
-  if (!s.total) { Room.dead(!tk && $('ticker').className === ''); if (price0 === 1) Mascot.fidget(.3); } else Room.won();   // Phase F 5: the room answers the spin (display only)
+  // Phase F 5: the room answers the spin (display only). Phase L: a run of dead spins is answered more: S.dead counts the spins in a row
+  // that paid nothing, he stirs in his sleep more often the longer the run (40% on the first, always from the fourth), and the tape runs on longer.
+  if (!s.total) { S.dead = (S.dead || 0) + 1; Room.dead(!tk && $('ticker').className === '', S.dead); if (price0 === 1 && Mascot.fidget(Math.min(1, .2 + .2 * S.dead))) trace('deadStir', S.dead); } else { S.dead = 0; Room.won(); }
   if (tkWon && s.kind !== 'max') Ticker.paid(tk, s.lines.filter(l => l.symbol === tk.symbol).reduce((a, l) => a + l.pay, 0));
   // a buy that paid less than its price gets no party: the amount counts up plainly, no tier name, no rays, no loot
   const price = (MODE[round.mode] || {}).cost || 1, dry = price > 1 && !round.ev.bonus && s.total < price * 100;
@@ -1866,7 +1943,7 @@ async function rocksBonus(steps, C) {
   const HEAD = !!(GAME.cal.rocks.nat.open && GAME.cal.rocks.nat.open.p >= 1);
   let last = null, of = steps.length ? steps[0].of - (steps[0].retrigger ? GAME.cal.rocks.nat.retSpins : 0) : 0, melted = [], i = 0;
   for (const s of steps) {
-    C.gate(1 + i); const sp = spd(), snd = reelSounds(null); Time.slam = Time.skipAll; last = s; Board.clearWins(); $('roWin').classList.remove('hit');
+    C.gate(1 + i); const sp = spd(), snd = reelSounds(null); beatStart(); last = s; Board.clearWins(); $('roWin').classList.remove('hit');   // Phase K: every free spin starts at the chosen speed
     // what the last spin left on the board must be what this spin starts with
     if (JSON.stringify(melted) !== JSON.stringify(s.carried)) mismatch('glasses carried', { spin: s.spin });
     Board.setGlasses(s.carried);
@@ -1882,7 +1959,7 @@ async function rocksBonus(steps, C) {
       if (!Time.ff && !FAST) { setTimeout(() => SymFx.burst(...SymFx.cell(opener.reel, opener.row), opener.value >= 25 ? 26 : 14, 'ice', 1.1), 240); if (opener.value >= 25) Board.shake(); }
       Bonus.set({ val3: '1', glasses: have0, note: opener.value > 1 ? `Head start: a x${opener.value} glass on ${GAME.cal.rocks.nat.ice} ice cubes.` : `Head start: a plain glass on ${GAME.cal.rocks.nat.ice} ice cubes.` }); await wait(sp.beat * 2.4);
     }
-    await Board.spin(s.grid, sp, { scat: 'three', onSlow: snd.onSlow, onStop: snd.onStop }); snd.stopRiser();
+    beatStart(); await Board.spin(s.grid, sp, { scat: 'three', onSlow: snd.onSlow, onStop: snd.onStop }); snd.stopRiser(); beatStart();   // a skip landed these reels: the glasses, the win and the melt still play
     if (s.landed.length > have0.length) {   // he flicks new glasses onto the board, one at a time, each with full ice
       const have = s.carried.concat(have0);
       for (const g of s.landed.slice(have0.length)) { have.push({ reel: g.reel, row: g.row, value: g.value, ice: GAME.cal.rocks.nat.ice }); Board.setGlasses(have); Sfx.play('glassLand', { rate: g.value >= 25 ? .8 : 1 });
@@ -1893,8 +1970,8 @@ async function rocksBonus(steps, C) {
     of = s.of; Board.setGlasses(s.glasses);
     Bonus.set({ val1: s.extra ? String(s.spin) : `${s.spin} OF ${s.of}`, val3: String(s.glasses.length), glasses: s.glasses, left: s.of - s.spin });
     C.spins++; if (s.pay > C.best) C.best = s.pay;
-    Bonus.set({ total: C.M(s.total) }); await showWin(s, C);
-    C.done(1 + i++);
+    beatStart(); Bonus.set({ total: C.M(s.total) }); await showWin(s, C); beatStart();
+    C.done(1 + i++); if (!s.lines.length && !s.glasses.length) await wait(sp.beat * .7);   // Phase K: a dead free spin still gets a breath before the next one
     if (s.total >= CAP_H) break;
     // after the spin pays, every glass loses one ice cube; a glass with none left is cleared
     melted = s.glasses.map(g => Object.assign({}, g, { ice: g.ice - 1 })).filter(g => g.ice > 0);
@@ -1910,18 +1987,19 @@ async function takeoverBonus(steps, C) {
   let last = null, struck = steps.length && steps[0].opened ? steps[0].opened : 0, of = steps.length ? steps[0].of - (steps[0].retrigger ? GAME.cal.takeover.retSpins : 0) : 0, glasses = [], i = 0;
   Bonus.strikes(struck);
   for (const s of steps) {
-    C.gate(1 + i); const sp = spd(), snd = reelSounds(null), show = !Time.ff && !FAST; Time.slam = Time.skipAll; last = s; Board.clearWins(); $('roWin').classList.remove('hit');
+    C.gate(1 + i); const sp = spd(), snd = reelSounds(null), show = !Time.ff && !FAST; beatStart(); last = s; Board.clearWins(); $('roWin').classList.remove('hit');
     Bonus.set({ lab1: s.extra ? 'EXTRA SPIN' : 'SPIN', val1: s.extra ? String(s.spin) : `${s.spin} OF ${Math.max(of, s.spin)}`, total: C.M(s.total - s.pay), lab3: 'STRUCK', val3: `${struck} OF 7`, note: s.extra ? 'The round keeps spinning until it has paid its price back.' : '' });
-    await Board.spin(s.landedGrid || s.grid, sp, { scat: 'three', onSlow: snd.onSlow, onStop: snd.onStop }); snd.stopRiser();
+    await Board.spin(s.landedGrid || s.grid, sp, { scat: 'three', onSlow: snd.onSlow, onStop: snd.onStop }); snd.stopRiser(); beatStart();   // a skip landed these reels: the contracts and their strikes still play
     if (s.retrigger) await retrigger(GAME.cal.takeover.retSpins, sp, `3 Penthouse buttons: +${GAME.cal.takeover.retSpins} spins.`);
     of = s.of; Bonus.set({ val1: s.extra ? String(s.spin) : `${s.spin} OF ${s.of}`, left: s.of - s.spin });
     if (s.contracts) {
       if (!s.landedGrid) mismatch('contracts without a landed board', { spin: s.spin });
       const cs = Board.mark(CONTRACT, 'slam', 170); if (show) cs.forEach((c, j) => setTimeout(() => { Sfx.play('contract'); Board.shake(); SymFx.burst(...SymFx.cell(c[0], c[1]), 10, 'red', .9); }, j * 170 + 230)); await wait(sp.beat * 1.3 + cs.length * 120);
-      for (const k of s.struckNow) { struck++; const hit = Board.mark(k, 'struck', 45); Sfx.play('strike'); if (show) hit.slice(0, 8).forEach(c => SymFx.burst(...SymFx.cell(c[0], c[1]), 5, 'red', .7)); Bonus.strikes(struck, k); Bonus.set({ val3: `${struck} OF 7`, note: `${symName(k)} is bought out and leaves the reels.` }); await wait(sp.beat * 1.5); }
+      for (const k of s.struckNow) { beatStart(); struck++; const hit = Board.mark(k, 'struck', 45); Sfx.play('strike'); if (show) hit.slice(0, 8).forEach(c => SymFx.burst(...SymFx.cell(c[0], c[1]), 5, 'red', .7)); Bonus.strikes(struck, k); Bonus.set({ val3: `${struck} OF 7`, note: `${symName(k)} is bought out and leaves the reels.` }); await wait(sp.beat * 1.5); }
       if (s.landedGrid) { Board.swap(s.grid); await wait(sp.beat); }
     }
     if (struck !== s.struck) mismatch('strike count', { spin: s.spin, struck, book: s.struck });
+    beatStart();
     if (s.deals && s.deals.length) for (const d of s.deals) {   // a sealed deal: a contract with nothing left to strike turns into a glass that stays
       glasses = glasses.concat([{ reel: d.reel, row: d.row, value: d.value }]); Board.banner('SEALED DEAL', 'seal'); Sfx.play('stamp'); Sfx.play('tier1', { rate: 1.2, gain: .8 }); if (show) Board.shake('shakebig');
       await wait(sp.beat * .9); Board.setGlasses(glasses); Sfx.play('glassLand', { rate: .8 }); if (show) SymFx.burst(...SymFx.cell(d.reel, d.row), 26, 'gold', 1.2);
@@ -1929,8 +2007,8 @@ async function takeoverBonus(steps, C) {
     }
     if (s.glasses) { glasses = s.glasses.map(g => ({ reel: g.reel, row: g.row, value: g.value })); Board.setGlasses(glasses); }
     C.spins++; if (s.pay > C.best) C.best = s.pay;
-    Bonus.set({ total: C.M(s.total) }); await showWin(s, C);
-    C.done(1 + i++);
+    beatStart(); Bonus.set({ total: C.M(s.total) }); await showWin(s, C);
+    C.done(1 + i++); if (!s.lines.length && !s.contracts) await wait(sp.beat * .7);   // Phase K: a breath after a dead free spin
     if (s.total >= CAP_H) break;
   }
   return last;
@@ -1944,7 +2022,7 @@ async function compoundBonus(steps, C) {
   const show = (s, note) => Bonus.set({ lab1: 'LIVES', val1: String(lives), lives, total: C.M(s.total), lab3: 'CHEQUES', val3: `${s.cheques.length} OF ${R * H}`, note, rung: topRung(s.cheques) });
   S.win = C.M(start.total); UI.draw(); show(start, 'The Penthouse buttons turn into the first cheques.'); await wait(sp0.beat * 2.2); C.done(1);
   for (const s of steps.slice(1)) {
-    C.gate(1 + i); const sp = spd(), empty = R * H - last.cheques.length, tense = empty <= 4 || lives === 1, fx = !Time.ff && !FAST; Time.slam = Time.skipAll;
+    C.gate(1 + i); const sp = spd(), empty = R * H - last.cheques.length, tense = empty <= 4 || lives === 1, fx = !Time.ff && !FAST; beatStart();   // Phase K: every respin starts at the chosen speed
     Bonus.set({ note: `Respin ${s.respin}.` }); $('well').classList.add('respin'); $('well').classList.toggle('tension', tense && fx); let stopR = null; if (tense) { Sfx.play('heart'); stopR = Sfx.play('riser', { dur: sp.beat * 1.5 / 1000, note: 4 }); }
     // ONE LIFE LEFT: a slow beat and a clear call before the cells spin
     const lastLife = lives === 1; $('well').classList.toggle('lastlife', lastLife);
@@ -1958,6 +2036,7 @@ async function compoundBonus(steps, C) {
         onLand: c => { if (fx) { Sfx.play('chequeLand'); SymFx.burst(...SymFx.cell(c.reel, c.row), 8, 'gold', .8); } },
         onBait: (c, kind) => { Sfx.play('formTease', { note: kind === 'diamond' ? 14 : 11 }); trace('formTease', { reel: c.reel, row: c.row, kind }); } });
       trace('formsSpin', { respin: s.respin, cells: cells.length, landed: s.landed.length, baits: spin.baits, lastLife }); }
+    beatStart();   // a skip landed these cells: the life lost, the climb and the count still play
     if (stopR) stopR(); $('well').classList.remove('respin', 'tension', 'lastlife'); if (lastLife) Ticker.label(BONUS_NAMES[3]);
     const lost = s.lives < lives && !s.landed.length, ups = last.cheques.length; last = s; lives = s.lives; Board.setCheques(s.cheques, true); Board.clearForms();
     if (fx) { const n = Math.min(ups, 10), top = topRung(s.cheques); for (let j = 0; j < n; j++) setTimeout(() => Sfx.play('rung', { note: Math.max(0, Math.min(14, top - n + j + 2)) }), j * 55); }
@@ -1972,11 +2051,12 @@ async function compoundBonus(steps, C) {
     await wait(sp.beat * (s.full || lost ? 1.8 : 1)); if (s.full || lost) { Ticker.label(BONUS_NAMES[3]); $('well').classList.remove('edge-red', 'edge-gold'); } C.done(1 + i++);
   }
   // THE END (Phase E): the round does not just stop. Every form is counted in, one after another, lowest first, then the board holds.
-  if (!Time.ff && !FAST && !Time.skipAll && last.cheques.length && !last.full) {
+  beatStart();
+  if (!Time.ff && !FAST && last.cheques.length && !last.full) {
     const sp = spd(), list = last.cheques.slice().sort((a, b) => a.amount * a.mult - b.amount * b.mult), gap = Math.max(40, Math.min(170, sp.beat * 4.5 / list.length));
     Bonus.set({ note: 'The forms are cashed.' }); Ticker.flash('CASHING IN', 'gold');
     for (let j = 0; j < list.length; j++) { const c = list[j], e = document.querySelector(`#fx > .chq[data-reel="${c.reel}"][data-row="${c.row}"]`); if (e) { const old = e.querySelector('.fs s'); if (old) old.remove(); e.classList.add('tally'); }
-      Sfx.play('rung', { note: Math.min(14, 2 + Math.round(12 * j / Math.max(1, list.length - 1))) }); await wait(gap); if (Time.slam || Time.skipAll) break; }
+      Sfx.play('rung', { note: Math.min(14, 2 + Math.round(12 * j / Math.max(1, list.length - 1))) }); await wait(gap); }   /* a skip runs the rest of the tally at eight times the speed: every form is still counted in */
     await wait(sp.beat * 2); Ticker.label(BONUS_NAMES[3]);
   }
   return last;
@@ -1984,7 +2064,7 @@ async function compoundBonus(steps, C) {
 
 // Blind Trust: a sealed envelope. It shakes, the seal breaks, the flap lifts and the bonus inside is named.
 const ENVELOPE = '<div class="env"><i class="env-back"></i><div class="env-letter"><span></span></div><i class="env-front"></i><i class="env-flap"></i><i class="env-seal"></i></div>';
-const bonusArt = t => BONUS_ART[t] === 'cheque' ? '<i class="mini-chq"><u>x250</u></i>' : symImg(BONUS_ART[t]);
+const bonusArt = t => BONUS_ART[t] === 'cheque' ? '<i class="mini-chq"><u>x250</u></i>' : BONUS_ART[t] === WILD ? glassHtml(3) /* Phase L: On The Rocks shows the painted glass on ice, as on the reels (it was the flat neat glass) */ : symImg(BONUS_ART[t]);
 async function envelopeReveal(card, t) {
   card.querySelector('.env-letter span').innerHTML = bonusArt(t); if (FAST) { card.classList.add('opened', 'named'); return; }
   const sp = spd(), stop = Sfx.play('riser', { dur: sp.beat * 3.4 / 1000, note: 3 });
@@ -2010,7 +2090,7 @@ async function playRound(round, from) {
     gate(i) { if (Time.ff && i >= from) { Time.ff = false; trace('resumedAt', i); } },
     done(i) { S.step = i + 1; if (!Time.ff && round.active && ev.bonus && Server.event) Server.event(String(i + 1)).catch(e => trace('eventFailed', e.code || String(e))); } };
   Board.money = h => fmtMoney(M(h)); Rotate.done();
-  Time.slam = false; Time.skipAll = false; Time.ff = from > 0; S.step = 0; S.win = 0; $('roWin').classList.remove('hit'); Board.clearWins(); Board.resetFx(); SymFx.clear(); Bonus.hide(); UI.draw();
+  Time.slam = false; Time.guard = 0; Time.ff = from > 0; S.step = 0; S.win = 0; $('roWin').classList.remove('hit'); Board.clearWins(); Board.resetFx(); SymFx.clear(); Bonus.hide(); UI.draw();
   setMascotState('idle'); trace('round', { mode: round.mode, branch: ev.branch, bonus: ev.bonus, steps: steps.length, from });
   const bail = round.mode === 'BAILOUT', blind = round.mode === 'BLIND';
   if (Time.ff) { Board.show(s0.grid); Ticker.idle(); } else { await baseStep(s0, C, round); C.done(0); }
@@ -2027,7 +2107,7 @@ async function playRound(round, from) {
   } else if (ev.bonus) {
     const t = ev.bonus, name = BONUS_NAMES[t], rest = steps.slice(1);
     const dress = () => { Ticker.label(name); Bonus.show(t, name); Board.clearWins(); Board.unmark('named'); Board.unmark('miss'); if (t === 3) { Board.hold = true; Board.drawFx(); } };
-    Auto.stop(); S.inBonus = true; UI.draw(); Sfx.music(t === 3 ? 'musicCompound' : 'musicBonus');
+    Auto.stop(); Hold.up(); S.inBonus = true; UI.draw();   // Phase K: hold-to-spin never drives a bonus Sfx.music(t === 3 ? 'musicCompound' : 'musicBonus');
     if (from > 0) { dress(); Time.ff = false; await showCard({ kind: 'resume', cls: 'intro', top: 'YOUR ROUND GOES ON', name, art: `<span class="c-big">${bonusArt(t)}</span>`, note: 'This bonus was open when the game closed. It picks up where it was.', tap: true }); Time.ff = true; }
     else {
       if (bail) await showCard({ kind: 'vault', cls: 'vaultc star', top: 'BANK BAILOUT', art: VAULT(), pre: c => { Star.place(); return vaultReveal(c, 'APPROVED', 'yes'); }, ms: 500 });
@@ -2047,14 +2127,16 @@ async function playRound(round, from) {
     await showCard({ kind: 'end' + t, cls: dry ? 'end dry' : 'end star', top: 'TOTAL WIN', name, tap: true, sub, note: dry ? `The market was closed. This round paid less than the ${fmtPlain(price)}x it cost.` : '', sound: dry ? 'lifeLost' : last.total >= LOUD_H ? null : 'tier1',
       count: dry || last.total >= CAP_H ? null : { to: M(last.total), h: last.total, bet }, pay: M(last.total),
       cover: async () => { Board.clearWins(); Board.resetFx(); SymFx.clear(); Bonus.hide(); Ticker.idle(); S.inBonus = false; Sfx.music('musicBase'); UI.draw(); } });
+    // Phase M: the total is banked. One long breath and he sinks deeper into the chair. Not after a round under its price (he sags, below) and not after a max win.
+    if (!dry && last.total < CAP_H) setMascotState('bonus_end', MASCOT.HOLD.bonus_end + Mascot.left());
   }
-  Time.skipAll = false; Time.slam = false; Time.ff = false;
+  Time.slam = false; Time.ff = false;
   // the total the screen ended on, against the book and against the server
   const shownH = last.total, shown = M(shownH);
   if (round.finalH != null && round.finalH !== shownH) mismatch('finalWin', { shownH, finalH: round.finalH });
   if (round.payout !== shown) mismatch('payout', { shown, payout: round.payout });
   S.win = round.payout; UI.draw();   // winnings are settled by what the server reported
-  { const price = (MODE[round.mode] || {}).cost || 1; if (price > 1 && !ARMABLE.has(round.mode) && shownH < price * 100) setMascotState('brick_react', 3200); }
+  { const price = (MODE[round.mode] || {}).cost || 1; if (price > 1 && !ARMABLE.has(round.mode) && shownH < price * 100) setMascotState('brick_react', MASCOT.HOLD.brick_react); }
   S.last = { mode: round.mode, betID: round.betID, shownH, finalH: round.finalH, shown, payout: round.payout, spins: C.spins, bestH: C.best, branch: ev.branch, bonus: ev.bonus, from };
   return S.last;
 }
@@ -2071,6 +2153,9 @@ const BOLT = '<svg viewBox="0 0 20 24"><path d="M12.5 1 3 13.5h5.6L6.4 23 17 9.6
 
 // Autoplay, as in the shell we took: pick 10, 25, 50 or 100 spins. It stops when a bonus starts, when Spin is pressed,
 // when the balance runs low and on any error. It plays the base spin, or Insider Tip while that is switched on.
+// the pause before autoplay or a held Spin starts the next round. Phase M: at normal speed it also waits for the man's move to end
+// (win_small is 1.5 s, the win hold 1.35 s). In turbo and super turbo nobody waits for him: his move plays on over the next spin.
+const nextGap = () => FAST ? 0 : spd().gap + (S.speed === 0 ? Mascot.left() : 0);
 const Auto = {
   left: 0,
   start(n) { this.left = n - 1; UI.draw(); startRound(); },
@@ -2080,7 +2165,7 @@ const Auto = {
       if (!this.left || S.busy) return;
       if (UI.priceOf(S.armed || 'BASE') > S.balance) { this.stop(); toast(ERR_TEXT.ERR_IPB); return; }
       this.left--; startRound();
-    }, FAST ? 0 : spd().gap);
+    }, nextGap());
   },
 };
 
@@ -2088,9 +2173,11 @@ const Auto = {
 const Hold = {
   on: false, t: 0, ate: false,
   down() { this.ate = false; clearTimeout(this.t); if (STAKE.replay || UI.flags.disabledAutoplay || !UI.config) return;
-    this.t = setTimeout(() => { this.on = true; this.ate = true; trace('holdSpin', true); if (!S.busy && Auto.left === 0 && !UI.isOpen() && $('fatal').hidden) startRound(); }, 450); },
+    // Phase K: a hold never arms inside a bonus (the key reads Skip there), and a bonus trigger lets go of it (Hold.up in the director),
+    // so a held key can never drive bonus spins or start a round the moment a bonus ends. The press is still eaten: a long press is no skip.
+    this.t = setTimeout(() => { this.ate = true; if (S.inBonus) { trace('holdSpin', 'not in a bonus'); return; } this.on = true; trace('holdSpin', true); if (!S.busy && Auto.left === 0 && !UI.isOpen() && $('fatal').hidden) startRound(); }, 450); },
   up() { clearTimeout(this.t); if (this.on) { this.on = false; trace('holdSpin', false); } },
-  next() { setTimeout(() => { if (!this.on || S.busy || UI.isOpen() || !$('fatal').hidden) return; if (UI.priceOf(S.armed || 'BASE') > S.balance) { this.up(); toast(ERR_TEXT.ERR_IPB); return; } startRound(); }, FAST ? 0 : spd().gap); },
+  next() { setTimeout(() => { if (!this.on || S.busy || S.inBonus || UI.isOpen() || !$('fatal').hidden) return; if (UI.priceOf(S.armed || 'BASE') > S.balance) { this.up(); toast(ERR_TEXT.ERR_IPB); return; } startRound(); }, nextGap()); },
 };
 
 // a value that is too long for its column shrinks its own text only
@@ -2102,7 +2189,7 @@ UI.fit = function (e, txt) {
   if (e.dataset.f === key && e.dataset.tight !== '1' && e.textContent.length === txt.length) { if (e.textContent !== txt) e.textContent = txt; return; }
   if (e.textContent !== txt || e.dataset.f !== key) {
     e.textContent = txt; e.dataset.f = key; e.style.fontSize = Layout.roFont + 'px'; lab.classList.remove('off'); Paint.now(lab); Paint.now(e);
-    const all = e.parentNode.clientWidth, w = e.offsetWidth, s = Layout.s || 1; let room = inl ? all - lab.offsetWidth - Layout.roFont * .3 : all;
+    const all = e.parentNode.clientWidth - (e.id === 'vBet' ? Layout.betCue || 0 : 0) /* Phase L: the bet well's arrow tab */, w = e.offsetWidth, s = Layout.s || 1; let room = inl ? all - lab.offsetWidth - Layout.roFont * .3 : all;
     if (inl && w > room && Layout.roFont * room / w * s < 11) { lab.classList.add('off'); room = all; }
     e.dataset.tight = w > room * .9 ? '1' : '';   /* close to its column's edge: measured every time */
     if (w > room) e.style.fontSize = Math.floor(Layout.roFont * room / w * 10) / 10 + 'px';
@@ -2120,7 +2207,7 @@ UI.draw = function (rolling) {
   $('bAuto').classList.toggle('on', auto); $('autoN').textContent = auto ? Auto.left : ''; $('hud').classList.toggle('busy', S.busy);
   $('bSpin').setAttribute('aria-label', STAKE.replay ? 'Play the replay' : auto ? 'Stop autoplay' : S.busy ? 'Skip' : 'Spin');
   document.body.classList.toggle('busy', lock); document.body.classList.toggle('in-bonus', S.inBonus);
-  for (const id of ['bBet', 'bBetUp', 'bBuy']) $(id).disabled = lock;
+  { const bi = S.levels.indexOf(S.bet); $('bBet').disabled = lock || bi <= 0; $('bBetUp').disabled = lock || bi >= S.levels.length - 1; $('bBuy').disabled = lock; }   // Phase I: minus is dim at the lowest bet, plus at the highest
   const tag = $('modeTag'); tag.hidden = !S.armed; if (S.armed) tag.textContent = `${MODE[S.armed].label.toUpperCase()} ON: ${fmtPlain(MODE[S.armed].cost)}x THE BET EVERY SPIN`;
   { const t = S.sound ? 'SOUND ON' : 'SOUND OFF'; if ($('bSoundT').textContent !== t) $('bSoundT').textContent = t; $('bSound').classList.toggle('off', !S.sound); } $('bSound').setAttribute('aria-pressed', S.sound); $('setSound').setAttribute('aria-checked', S.sound);
 };
@@ -2136,15 +2223,20 @@ UI.sess = function () {
 };
 UI.bet = function (d) {
   if (S.busy || Auto.left > 0 || STAKE.replay) return; const L = S.levels, n = L.length; if (!n) return;
-  S.bet = L[(Math.max(0, L.indexOf(S.bet)) + d + n) % n]; UI.draw(); UI.syncPanels();
+  // Phase I: the keys stop at the ends. Up to here plus at the top bet wrapped round to the lowest bet, and minus at the lowest to the top.
+  const i = Math.max(0, L.indexOf(S.bet)), j = Math.max(0, Math.min(n - 1, i + d)); if (j === i) return;
+  S.bet = L[j]; UI.draw(); UI.syncPanels();
 };
 // the list of bets (Phase G): a tap on the bet plate. On a phone it is the only way to change the bet from the bar.
 UI.openBet = function () { if (S.busy || Auto.left > 0 || STAKE.replay || !S.levels.length) return; UI.renderBet(); UI.open('modalBet'); };
 UI.renderBet = function () { $('betBal').textContent = stakeBalance(S.balance); $('betPick').innerHTML = S.levels.map((v, i) => `<button class="chunk${v === S.bet ? ' go' : ''}" data-bet="${i}" aria-pressed="${v === S.bet}">${esc(fmtMoney(v))}</button>`).join(''); };
-UI.setSpeed = function (v) { S.speed = v; if (UI.flags.disabledTurbo) S.speed = 0; else if (UI.flags.disabledSuperTurbo && S.speed > 1) S.speed = 0; store.set(SPEED_KEY, S.speed); UI.draw(); };
+UI.setSpeed = function (v) { S.speed = v; if (UI.flags.disabledTurbo) S.speed = 0; else if (UI.flags.disabledSuperTurbo && S.speed > 1) S.speed = 0; store.set(SPEED_KEY, S.speed); UI.draw(); UI.speedLabel(); };
+// Phase K: the speed says its name when the key is tapped, and once on load when a visit starts faster than normal
+const SPEED_LABEL = ['NORMAL SPEED', 'TURBO', 'SUPER TURBO'];
+UI.speedLabel = function () { const e = $('speedTag'); if (!e) return; e.textContent = SPEED_LABEL[S.speed]; e.dataset.speed = S.speed; e.hidden = false; e.classList.remove('on'); void e.offsetWidth; e.classList.add('on'); trace('speedLabel', SPEED_LABEL[S.speed]); clearTimeout(UI.speedT); UI.speedT = setTimeout(() => { e.classList.remove('on'); e.hidden = true; }, 1700); };
 
 // ---- panels ----
-UI.open = function (id) { UI.closeAll(); $(id).classList.add('on'); trace('open', id); };
+UI.open = function (id) { UI.closeAll(); UI.zoom(); $(id).classList.add('on'); trace('open', id); };
 UI.closeAll = function () { document.querySelectorAll('.modal.on').forEach(m => m.classList.remove('on')); };
 UI.isOpen = () => !!document.querySelector('.modal.on');
 UI.openBuy = function () {
@@ -2163,8 +2255,9 @@ UI.renderBuy = function () {
     // a mode that stays on is a switch, not a buy: it says so, and it shows whether it is on
     const btn = stay ? `<button class="switch lab" role="switch" aria-checked="${on}" data-buy="${k}"${poor ? ' disabled' : ''}><i></i><span>${on ? 'ON' : 'OFF'}</span></button>` : `<button class="chunk go" data-buy="${k}"${poor ? ' disabled' : ''}>Buy</button>`;
     return `<div class="buy${on ? ' on' : ''}${stay ? ' stay' : ''}${open ? ' open' : ''}${poor ? ' poor' : ''}" data-mode="${k}"><div class="b-plate"><div class="b-name">${esc(m.label)}</div></div>
-      ${BUY_PIC[k] && ART[BUY_PIC[k]] ? `<img class="b-pic" alt="" draggable="false" src="${artUrl(BUY_PIC[k])}">` : '<i class="b-pic"></i>'}
+      ${k === 'ROCKS' ? `<span class="b-pic b-glass">${glassHtml(3)}</span>` /* Phase L: the painted glass of the bonus itself, on ice (it was the flat neat glass) */ : BUY_PIC[k] && ART[BUY_PIC[k]] ? `<img class="b-pic" alt="" draggable="false" src="${artUrl(BUY_PIC[k])}">` : '<i class="b-pic"></i>'}
       <div class="b-line">${esc(poor ? 'Not enough balance for this bet.' : buyLine(k))}</div>
+      <div class="b-mini"><span>MAX <b>${fmtX(m.maxWin)}</b></span><span class="b-vol" role="img" aria-label="Swing ${v} of 5"><span>SWING</span>${BOLT.repeat(v)}${BOLT_OFF.repeat(5 - v)}</span></div>
       <div class="b-foot"><div class="b-price"><b>${esc(fmtMoney(price))}</b><span>${fmtPlain(m.cost)}x<i> ${stay ? 'a spin' : 'the bet'}</i></span></div>${btn}</div>${poor ? '<div class="b-poor" hidden>Not enough balance for this bet.</div>' : ''}
       <button class="b-info" data-info="${k}" aria-label="Details: ${esc(m.label)}" aria-expanded="${open}"><span>${open ? 'x' : 'i'}</span></button>
       <div class="b-more"><div class="b-what">${esc(buyText(k))}</div>${stay ? `<div class="b-stay">${on ? 'ON. STAYS ON UNTIL YOU SWITCH IT OFF' : 'A SWITCH. STAYS ON UNTIL YOU SWITCH IT OFF'}</div>` : ''}
@@ -2174,17 +2267,20 @@ UI.renderBuy = function () {
 };
 // The list fitted to the window. Columns from its width, then the row height: all rows on screen where they fit, else as many whole rows
 // as fit, each exactly a share of the room, and the list scrolls row by row (CSS scroll snap). Then every name is set on its plate.
-const BUYFIT = { minW: [158, 132], minH: [150, 112], maxH: 230, gap: [8, 6], cols: 4, shortH: 460 };
+const BUYFIT = { minW: [158, 132], minH: [150, 112], maxH: 230, gap: [8, 6], cols: 4, shortH: 460, statsH: 205 };   // statsH: a card this high or higher shows max win and swing on its face (Phase L)
+// Phase L: every panel grows with a big window. One factor (--mz) for all sheets: 1 up to 1280 by 720, then with the window, to 1.75.
+// The sheet is laid out at its own size and drawn bigger (CSS transform), so every text and key grows by the same factor.
+UI.zoom = function () { const z = Math.max(1, Math.min(1.75, innerWidth / 1280, innerHeight / 720)); if (UI.mz !== z) { UI.mz = z; document.documentElement.style.setProperty('--mz', z.toFixed(4)); } return z; };
 UI.fitBuy = function () { const list = $('buyList'), n = list.children.length; if (!n || !$('modalBuy').classList.contains('on')) return;
-  const B = BUYFIT, sh = innerHeight < B.shortH ? 1 : 0, gap = B.gap[sh], sheet = list.closest('.sheet'), cs = getComputedStyle(sheet), ms = getComputedStyle($('modalBuy'));
+  const z = UI.zoom(), vh = innerHeight / z, B = BUYFIT, sh = vh < B.shortH ? 1 : 0, gap = B.gap[sh], sheet = list.closest('.sheet'), cs = getComputedStyle(sheet), ms = getComputedStyle($('modalBuy'));
   list.style.height = ''; const W = list.clientWidth, cols = Math.max(1, Math.min(B.cols, Math.floor((W + gap) / (B.minW[sh] + gap)))), rows = Math.ceil(n / cols);
-  const avail = Math.max(B.minH[1], innerHeight - parseFloat(ms.paddingTop) - parseFloat(ms.paddingBottom) - (list.getBoundingClientRect().top - sheet.getBoundingClientRect().top) - parseFloat(cs.paddingBottom) - parseFloat(cs.borderBottomWidth) - 4);   // the room under the head when the sheet is as tall as the window lets it be
+  const avail = Math.max(B.minH[1], vh - (parseFloat(ms.paddingTop) + parseFloat(ms.paddingBottom) + (list.getBoundingClientRect().top - sheet.getBoundingClientRect().top)) / z - parseFloat(cs.paddingBottom) - parseFloat(cs.borderBottomWidth) - 4);   // the room under the head when the sheet is as tall as the window lets it be (in the sheet's own px)
   let h; if (rows * B.minH[sh] + (rows - 1) * gap <= avail) h = Math.min(B.maxH, (avail - (rows - 1) * gap) / rows);
   else { const vis = Math.max(1, Math.floor((avail + gap) / (B.minH[sh] + gap))); h = (avail - (vis - 1) * gap) / vis; list.style.height = avail + 'px'; }
-  list.style.setProperty('--bcols', cols); list.style.setProperty('--bh', Math.floor(h) + 'px'); list.style.setProperty('--bgap', gap + 'px'); list.classList.toggle('low', !!sh || h < 156); list.classList.toggle('narrow', (W - (cols - 1) * gap) / cols < 182);
+  list.style.setProperty('--bcols', cols); list.style.setProperty('--bh', Math.floor(h) + 'px'); list.style.setProperty('--bgap', gap + 'px'); list.classList.toggle('low', !!sh || h < 156); list.classList.toggle('narrow', (W - (cols - 1) * gap) / cols < 182); list.classList.toggle('stats', !sh && h >= B.statsH); list.classList.toggle('slim', (W - (cols - 1) * gap) / cols < 216);
   for (const c of list.children) { const e = c.querySelector('.b-name'), label = MODE[c.dataset.mode].label; Letters.clear(e); Letters.set(e, label, { room: e.parentElement.clientWidth - 9, k: .74, min: 8.05, plain: label }); }
 };
-addEventListener('resize', () => setTimeout(() => UI.fitBuy(), 120));
+addEventListener('resize', () => setTimeout(() => { UI.zoom(); UI.fitBuy(); }, 120));
 
 let confirmMode = null;
 UI.openConfirm = function (k) {
@@ -2247,8 +2343,14 @@ UI.init = function () {
   $('autoPick').innerHTML = AUTO_COUNTS.map((n, i) => `<button class="chunk${i ? '' : ' go'}" data-n="${n}">${n}</button>`).join('');
   $('autoPick').addEventListener('click', e => { const b = e.target.closest('[data-n]'); if (!b) return; UI.closeAll(); Auto.start(+b.dataset.n); });
   document.addEventListener('click', e => { if (e.target.closest('[data-close]')) UI.closeAll(); else if (e.target.classList && e.target.classList.contains('modal')) UI.closeAll(); });
-  $('card').addEventListener('click', () => cardTap());
-  $('well').addEventListener('click', () => { if (S.busy) skip(); });
+  // Phase K: a press that began before a card opened never closes it (a finger held on Spin through a bonus trigger, then lifted, landed
+  // its click on the intro card that had come up under it)
+  { let downAt = 0; addEventListener('pointerdown', () => { downAt = performance.now(); }, true);
+    $('card').addEventListener('click', () => { if (downAt < Card.shownAt) { trace('cardTapStale'); return; } cardTap(); }); }
+  // Phase K: a touch on the reels is not a skip (on a phone the board is most of the screen and a stray thumb ran whole bonuses short).
+  // There the Spin key is the one skip. A mouse click on the reels still skips, as before.
+  { let touch = false; $('well').addEventListener('pointerdown', e => { touch = e.pointerType === 'touch' || e.pointerType === 'pen'; });
+    $('well').addEventListener('click', () => { if (!S.busy) return; if (touch) { trace('wellTouch'); return; } skip(); }); }
   $('fatalBtn').addEventListener('click', () => location.reload());
   addEventListener('keydown', e => {
     if (e.code === 'Escape') { UI.closeAll(); return; }
@@ -2345,7 +2447,7 @@ function buyText(k, short) {
 }
 // Phase F: one short line a mode for its card in the bonus menu. The full text (buyText) is behind the card's i.
 function buyLine(k) { const F = FACTS, c = F.c; return { TIP: `A bonus about ${oneIn(F.tipAny)} spins.`, BULL: 'One spin. The Ticker always stops.', ROCKS: `${c.rocks.buy.spins} free spins, sticky whisky on ice.`,
-  BLIND: 'A sealed envelope: one of three bonuses.', TAKEOVER: `${c.takeoverBuy.spins} free spins. Contracts strike symbols off.`, COMPOUND: `Hold and respin, ${c.compound.std.lives} lives. Cheques climb.`, BAILOUT: 'All or nothing: the vault or bust.' }[k]; }
+  BLIND: 'A sealed envelope: one of three bonuses.', TAKEOVER: `${c.takeoverBuy.spins} free spins that strike symbols off.`, COMPOUND: `Hold and respin, ${c.compound.std.lives} lives. Cheques climb.`, BAILOUT: 'All or nothing: the vault or bust.' }[k]; }
 function rulesHtml() {
   const F = FACTS, c = F.c, cfg = GAME.cfg, B = F.B, rk = c.rocks, tk = c.takeover, tb = c.takeoverBuy, ci = c.compound, FL = UI.flags || {};
   const money = x => fmtMoney(Math.round(x * S.bet)), sym = s => `<img class="r-sym" alt="" src="${artUrl('sym' + s)}">`;
@@ -2454,10 +2556,10 @@ function rulesHtml() {
   <li>Any win at all from one round of each mode: ${GAME.modes.map(m => `${esc(m.label)} 1 in ${m.hitOneIn.toFixed(2)}`).join(', ')}.</li></ul>` : ''}
   <h3>Buttons</h3>
   <ul>
-  <li><b>Spin</b> (the wide stone with the gold arrows): plays one round. Press it while a round plays to skip: the rest of that round, a bonus included, is shown quickly. The result does not change.${FL.disabledSpacebar ? '' : ' The space bar does the same.'} A tap on the reels also skips.${FL.disabledAutoplay ? '' : ' Hold Spin' + (FL.disabledSpacebar ? '' : ' or the space bar') + ' down to keep spinning until you let go.'}</li>
-  <li><b>Bet</b>: the minus and plus keys on the bar lower and raise the bet. A tap on the bet amount opens the list of bets. On a phone the bar has no minus and plus: tap the bet amount. Every price in the game is a multiple of this bet.</li>
+  <li><b>Spin</b> (the wide stone with the gold arrows): plays one round. Press it while a spin plays to skip that spin: its reels land at once. The next spin of a bonus plays at its own speed again. The result does not change.${FL.disabledSpacebar ? '' : ' The space bar does the same.'} With a mouse, a click on the reels also skips.${FL.disabledAutoplay ? '' : ' Hold Spin' + (FL.disabledSpacebar ? '' : ' or the space bar') + ' down to keep spinning until you let go. A bonus stops it.'}</li>
+  <li><b>Bet</b>: the minus and plus keys on the bar lower and raise the bet. A tap on the bet amount opens the list of bets. On a phone held upright the minus and plus keys stand in the row under the bar. On a phone held sideways there is no minus and plus: tap the bet amount, the gold arrow marks it. Every price in the game is a multiple of this bet.</li>
   ${FL.disabledAutoplay ? '' : '<li><b>Autoplay</b> (the small stone with the gold square): pick 10, 25, 50 or 100 spins. While it runs, press it or Spin to stop it. It also stops when a bonus starts or the balance runs low.</li>'}
-  ${FL.disabledTurbo ? '' : '<li><b>Speed</b> (the small stone with the double arrow): press once for Turbo (one bolt), again for Super Turbo (two bolts), a third time for normal speed. Results do not change.</li>'}
+  ${FL.disabledTurbo ? '' : '<li><b>Speed</b> (the small stone with the double arrow): press once for Turbo (one bolt), again for Super Turbo (two bolts), a third time for normal speed. The game says the speed when you change it. Turbo is kept for your next visit, Super Turbo is not. Results do not change.</li>'}
   ${FL.disabledBuyFeature ? '' : '<li><b>Buy Bonus</b>: the bonus menu. Each mode shows what it does and its price, and asks you to confirm before anything is taken. In the confirm, - and + change the bet and <b>Never Mind</b> closes it. Insider Tip is a switch: <b>Switch On</b> takes nothing until you press Spin, then every spin takes its price until you switch it off.</li>'}
   <li><b>Menu</b>: this panel, with the settings on top and the rules under them. <b>Close</b> closes any panel.</li>
   <li><b>Sound</b>: one switch for all sound, on or off. <b>Menu</b> has the same switch, a volume for the music and a volume for the effects${FL.disabledFullscreen ? '' : ', and full screen'}.</li>
@@ -2509,7 +2611,7 @@ async function resumeFromServer(reason) {
 }
 // after anything that broke while a round was on screen: clear the board's extras and ask the server where things stand
 async function refreshAfterFault() {
-  Board.clearWins(); Board.resetFx(); Bonus.hide(); Ticker.idle(); S.inBonus = false; $('card').hidden = true; Time.ff = false; Time.skipAll = false; Sfx.music('musicBase'); setMascotState('idle');
+  Board.clearWins(); Board.resetFx(); Bonus.hide(); Ticker.idle(); S.inBonus = false; $('card').hidden = true; Time.ff = false; Time.slam = false; Sfx.music('musicBase'); setMascotState('idle');
   try { const a = await Server.auth(); S.balance = a.balance.amount; if (a.round && a.round.active) { const r = await endRoundSafely(); if (r && r.balance) S.balance = r.balance.amount; } } catch (e) { toast(errText(e)); }
 }
 const FATAL = new Set(['ERR_IS', 'ERR_ATE', 'ERR_LOC', 'ERR_MAINTENANCE', 'ERR_LAUNCH']);
@@ -2545,8 +2647,11 @@ async function startRound(mode) {
 // A skip (a tap on the reels, Spin or Space while a round plays): the rest of the round's show runs short, a bonus included. The reels
 // land now, pauses run at an eighth, and that holds until the round ends. A moment that waits for a tap still waits: a tap while it is
 // up belongs to the moment (it jumps the count-up, or closes it), never to what is behind it. The result is never changed, only how long it is shown.
-function cardTap() { if (tapResolve) tapped(); else Time.slam = true; }
-function skip() { if (!$('card').hidden) { cardTap(); return; } if (UI.flags.disabledSlamstop) return; Time.slam = true; Time.skipAll = true; Board.slam(); trace('skip'); }
+// Phase K: a skip is for the step on screen only. It ends with the beat: the next free spin, respin, feature beat or win plays at the
+// chosen speed again. (Up to here one tap set skipAll, and the whole rest of the round, a bonus included, ran at eight times the speed
+// with no reels shown.) A tap on a card only shortens the card's own reveal (Card.pre), and never leaks into what comes after it.
+function cardTap() { if (tapResolve) tapped(); else if (Card.pre) Time.slam = true; }
+function skip() { if (!$('card').hidden) { cardTap(); return; } if (UI.flags.disabledSlamstop) return; if (performance.now() < Time.guard) { trace('skipGuarded'); return; } Time.slam = true; Board.slam(); trace('skip'); }
 function pressSpin() {
   if (!UI.config || UI.isOpen() || !$('fatal').hidden) return;
   if (STAKE.replay) { stakeReplayPlay(); return; }
@@ -2557,13 +2662,14 @@ function pressSpin() {
 
 async function boot() {
   Sfx.init();
-  { const v = +store.get(SPEED_KEY); if (v >= 0 && v <= 2) S.speed = v | 0; if (LOCAL_PAGE && Q.has('speed')) S.speed = Math.max(0, Math.min(2, +Q.get('speed') | 0)); S.sound = store.get(SOUND_KEY) !== '0'; }
+  // Phase K: turbo is remembered between visits, super turbo is not. A visit that was left in super turbo starts in turbo.
+  { const v = +store.get(SPEED_KEY); if (v >= 0 && v <= 2) S.speed = Math.min(1, v | 0); if (LOCAL_PAGE && Q.has('speed')) S.speed = Math.max(0, Math.min(2, +Q.get('speed') | 0)); S.sound = store.get(SOUND_KEY) !== '0'; }
   const connecting = (STAKE.replay ? stakeReplayLoad() : Server.auth()); connecting.catch(() => {});
   AVIF_OK = !(LOCAL_PAGE && Q.get('avif') === '0') && await avifProbe();
   try { await loadArt(p => { $('loaderFill').style.width = Math.round(p * 100) + '%'; }); }
   catch (e) { S.errors.push(String(e)); $('loaderMsg').textContent = 'Could not load the game. Check your connection and reload.'; return; }
   $('bg').style.backgroundImage = `url(${artUrl('bg')})`; Letters.init();
-  document.documentElement.style.setProperty('--stone', `url(${artUrl('hudPanelM')})`);
+  document.documentElement.style.setProperty('--stone', `url(${artUrl('hudPanelM')})`); document.documentElement.style.setProperty('--tile', `url(${artUrl('hudBuy')})`);   // --tile: the blank painted stone, for the keys of the key row (Phase L)
   $('frame').src = artUrl('frame'); $('logo').src = artUrl('logo'); $('ledge').src = artUrl('ledge'); $('chairGround').src = artUrl('chairGround'); Mascot.init();
   for (const [id, k] of [['iArrow', 'hudBuy'], ['kMenu', 'iconMenu'], ['kMinus', 'iconMinus'], ['kPlus', 'iconPlus'], ['kSound', 'iconSound'], ['kMuted', 'iconMuted'], ['iSpin', 'hudSpin'], ['iAuto', 'hudAuto'], ['iTurbo', 'hudTurbo']]) $(id).src = artUrl(k);
   // the opening board: from the engine in the local build, else a fixed board that pays nothing
@@ -2574,19 +2680,20 @@ async function boot() {
   addEventListener('resize', relay); addEventListener('orientationchange', () => setTimeout(relay, 60));
   if (window.ResizeObserver) new ResizeObserver(relay).observe(document.documentElement);
   window.__g1p = { ART, S, CFG, TRACE, Time, GAME, STAKE, round: startRound, play: startRound, ready: false, idle: () => !S.busy && Auto.left === 0, mathHash: GAME.hash, unit: API / 100, layout: () => document.body.dataset.layout, scale: () => Layout.s, tick: () => Layout.tick, tiles: () => Layout.tiles,
-    geo: () => Layout.geo, side: () => Layout.side, draw: () => UI.draw(), auto: () => Auto.left, audio: () => Sfx.report(), mascot: () => Mascot.state, mascotInfo: () => Mascot.info(), mascotSeek: (a, t) => Mascot.seek(a, t), mascotResume: () => Mascot.resume(), mascotPause: on => Mascot.pause(on), fxCost: () => SymFx.cost, forms: { tier: formTier, short: shortMoney, texts: formTexts, pick: formPick, cfg: FORMS }, letters: Letters, hold: () => Hold.on,
+    geo: () => Layout.geo, side: () => Layout.side, draw: () => UI.draw(), auto: () => Auto.left, audio: () => Sfx.report(), mascot: () => Mascot.state, mascotInfo: () => Mascot.info(), mascotSeek: (a, t) => Mascot.seek(a, t), mascotResume: () => Mascot.resume(), mascotPause: on => Mascot.pause(on), mascotSet: (n, h) => setMascotState(n, h), mascotPlay: n => Mascot.demo(n), fxCost: () => SymFx.cost, forms: { tier: formTier, short: shortMoney, texts: formTexts, pick: formPick, cfg: FORMS }, letters: Letters, hold: () => Hold.on,
     // the max win moment's light on the man: where his face and the hole are, and (local pages only, for the layout check) the moment itself
     starFace: () => Star.face(), starHole: () => Object.assign(Star.hole(), { clear: STAR.CLEAR }), starShow: () => { if (LOCAL_PAGE) maxMoment('Layout check.', 0); } };
   let a;
   try { a = await connecting; }
   catch (e) { $('loader').remove(); document.body.classList.add('ready'); UI.fatal(errText(e)); window.__g1p.ready = true; window.__g1p.failed = e.code || String(e); return; }
-  UI.config = a.replay ? a.config : stakeConfig(a);
+  UI.config = a.replay ? a.config : stakeConfig(a); Layout.apply();   // Phase L: again, now that the flags are known (a hidden key leaves no gap in the key row)
   S.levels = UI.config.betLevels; S.bet = UI.config.defaultBetLevel; S.balance = a.balance.amount;
   if (a.round && a.round.active && S.levels.includes(a.round.amount)) S.bet = a.round.amount;
   CardFx.rays(); UI.draw(); CardFx.size(); await warmCard(); await warmMore();
   $('loader').remove(); document.body.classList.add('ready'); window.__g1p.ready = true; setTimeout(warmArt, 400);
   trace('ready', { local: !!STAKE.local, replay: STAKE.replay, currency: STAKE.currency });
   Sfx.load(); Sfx.music('musicBase');   // sound is fetched after the board is up; it starts with the first tap
+  if (S.speed && !a.replay) setTimeout(() => UI.speedLabel(), 600);   // Phase K: a visit that starts faster than normal says so once
   if (a.replay) { stakeReplayReady(); if (LOCAL_PAGE && Q.has('go')) stakeReplayPlay(); return; }
   // an unfinished round comes back from authenticate with how far it had got (round.event): pick it up there and close it
   if (a.round && a.round.active && a.round.ev) {
